@@ -97,10 +97,16 @@ Console.WriteLine($"Bonjour, tu t'appelles {prenomBis} {nomDeFamilleBis}, tu as 
 
 #region Nombre Aléatoire
 
+// Pour générer un nombre aléatoire, on va avoir besoin de deux bords, un minimum et un maximum
+
 int nbMin = 0;
 int nbMax = 10;
 
+// On va devoir créer un objet de type Random pour avoir accès aux fonctionnalités de génération de nombre
+
 var random = new Random();
+
+// On va faire usage de cette méthode pour générer notre nombre via les deux bords (attention, le bord supérieur est exclu)
 
 int nbAleatoireEntre0Et10 = random.Next(nbMin, nbMax + 1);
 

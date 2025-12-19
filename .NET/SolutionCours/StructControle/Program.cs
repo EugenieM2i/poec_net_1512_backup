@@ -3,11 +3,11 @@
 int monNombreA = 5;
 int monNombreB = 8;
 
-int laSomme = monNombreA + monNombreB;
-int laDifference = monNombreA - monNombreB;
-int leProduit = monNombreA * monNombreB;
-int leQuotient = monNombreA / monNombreB;
-int leModulo = 10 % 3;
+int laSomme = monNombreA + monNombreB; // Addition
+int laDifference = monNombreA - monNombreB; // Soustraction
+int leProduit = monNombreA * monNombreB; // Multiplication
+int leQuotient = monNombreA / monNombreB; // Division
+int leModulo = 10 % 3; // Reste d'une division euclidienne
 
 Console.WriteLine($"10 / 4 en int = {10 / 4}");
 Console.WriteLine($"10 / 4 en double = {10 / 4.0}");
@@ -18,12 +18,12 @@ Console.WriteLine($"10 / 4 en double = {10 / 4.0}");
 
 int monNombre = 32;
 
-bool superieurA50 = monNombre > 50;
-bool inferieurA50 = monNombre < 50;
-bool egalA50 = monNombre == 50;
-bool inferieurOuEgalA50 = monNombre <= 50;
-bool superieurOuEgalA50 = monNombre >= 50;
-bool differentDe50 = monNombre != 50;
+bool superieurA50 = monNombre > 50; // Supériorité stricte
+bool inferieurA50 = monNombre < 50; // Infériorité stricte
+bool egalA50 = monNombre == 50; // Egalité
+bool inferieurOuEgalA50 = monNombre <= 50; // Infériorité
+bool superieurOuEgalA50 = monNombre >= 50; // Supériorité
+bool differentDe50 = monNombre != 50; // Différence
 
 #endregion
 
@@ -42,6 +42,14 @@ bool estMajeurETNePossedePasLePermis = estMajeur && !estTitulaireDuPermis; // ET
 
 Console.Write("Votre age: ");
 int age = Convert.ToInt32(Console.ReadLine());
+
+/* Syntaxe: if (condition booléenne) {...} else if (condition booléenne) {...} else {...}
+ * Il est possible d'avoir uniquement le 'if'
+ * 
+ * Il est possible d'avoir autant d'else if que l'on veut, mais on peut n'avoir qu'un seul if
+ * 
+ * On peut omettre le else final
+ */
 
 if (age >= 21) Console.WriteLine("Vous êtes majeur aux USA !");
 else if (age >= 18)
@@ -119,6 +127,8 @@ Console.WriteLine($"Votre famille est {(nbEnfants > 2 ? "grande" : "petite")}");
 #endregion
 
 #region SWITCH EXPRESSION
+
+// Disponible à partir de C# 8.0, il est possible de conditionner la valeur d'une variable en se basant sur un ensemble de valeurs possibles grâce à une 'switch expression'
 
 Console.WriteLine("=== SODAS ===");
 Console.WriteLine("1. Coca Cola");

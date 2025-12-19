@@ -16,6 +16,8 @@ Console.WriteLine("Fin de boucle...");
 
 #region DO...WHILE...
 
+// Permet d'effectuer la suite des instructions au moins une fois avant le bouclage (va se faire du coup au moins une fois même si le bouclage ne doit pas avoir lieu)
+
 int unNombreBis = 15;
 
 do
@@ -31,6 +33,8 @@ Console.WriteLine("Fin de boucle...");
 #endregion
 
 #region INCREMENT BEFORE / AFTER
+
+// On peut incrémenter une valeur numérique de 1 via '++'. L'incrémentation va se faire en amont ou en aval de l'affichage ou de l'utilisation de la variable selon si l'on met le symbole avant ou après la variable.
 
 int nombreEntier = 1;
 
@@ -53,6 +57,9 @@ Console.WriteLine("Fin de la boucle");
 #endregion
 
 #region CONTINUE...BREAK...
+
+// 'continue' => Permet de passer à la boucle suivante directement en zappant la suite des instructions du bouclage actuel
+// 'break' => Permet de casser la boucle et de passer à la suite du programme
 
 int nombreEntierBis = 0;
 
