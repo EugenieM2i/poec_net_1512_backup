@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoSansInstructionSuperieur/DemoSansInstructionSuperieur.csproj" />
+  <Project Path="ManipVariables/ManipVariables.csproj" />
+</Solution>
