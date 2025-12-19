@@ -94,3 +94,14 @@ nomDeFamilleBis = Console.ReadLine();
 Console.WriteLine($"Bonjour, tu t'appelles {prenomBis} {nomDeFamilleBis}, tu as {ageBis} ans et tu touches un salaire de {salaireBis} euros par ans !");
 
 #endregion
+
+#region Nombre Aléatoire
+
+int nbMin = 0;
+int nbMax = 10;
+
+var random = new Random();
+
+int nbAleatoireEntre0Et10 = random.Next(nbMin, nbMax + 1);
+
+#endregion

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManipVariables")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4725d8f0abeca19b53bab4bf53178678fd6e30a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+feef9ddf8e36458ed2b95da6b1011a3173b4b79e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManipVariables")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManipVariables")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

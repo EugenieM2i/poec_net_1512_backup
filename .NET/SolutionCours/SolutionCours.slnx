@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="DemoSansInstructionSuperieur/DemoSansInstructionSuperieur.csproj" />
+  <Project Path="LesBoucles/LesBoucles.csproj" Id="290e663f-d6c0-4034-b9be-6ac247353a80" />
   <Project Path="ManipVariables/ManipVariables.csproj" />
+  <Project Path="StructControle/StructControle.csproj" Id="1dc78296-6701-4e25-a4d0-5e6fdabd445e" />
 </Solution>
