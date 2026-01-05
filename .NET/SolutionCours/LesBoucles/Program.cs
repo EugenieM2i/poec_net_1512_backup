@@ -18,7 +18,7 @@ Console.WriteLine("Fin de boucle...");
 
 // Permet d'effectuer la suite des instructions au moins une fois avant le bouclage (va se faire du coup au moins une fois même si le bouclage ne doit pas avoir lieu)
 
-int unNombreBis = 15;
+int unNombreBis = 5;
 
 do
 {

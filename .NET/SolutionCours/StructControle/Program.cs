@@ -152,6 +152,19 @@ double lePrix = choixUtilisateurBis switch
     _ => 0.0
 };
 
+//switch (choixUtilisateurBis)
+//{
+//    case "1":
+//        lePrix = 2.40;
+//        break;
+//    case "2":
+//        lePrix = 2.70;
+//        break;
+//    default:
+//        lePrix = 0.0;
+//        break;
+//}
+
 int laNote = 17;
 
 string appreciation = laNote switch

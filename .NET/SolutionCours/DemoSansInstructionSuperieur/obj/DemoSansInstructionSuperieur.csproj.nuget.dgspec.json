@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj": {}
+    "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj": {
+    "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj",
+        "projectUniqueName": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj",
         "projectName": "DemoSansInstructionSuperieur",
-        "projectPath": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj",
+        "projectPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\DemoSansInstructionSuperieur.csproj",
         "packagesPath": "C:\\Users\\Administrateur\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\obj\\",
+        "outputPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\DemoSansInstructionSuperieur\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

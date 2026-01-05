@@ -77,21 +77,21 @@ string nomDeFamilleBis = string.Empty;
 
 // Pour récupérer une information utilisateur, on va utiliser Console.ReadLine() de sorte à lire l'entrée, puis on va la convertir (si besoin) en un type voulu
 
-Console.Write("Quel est ton age ? ");
-string ageEntreParUtilisateurEnTexte = Console.ReadLine();
-int ageConvertiEnNombre = Convert.ToInt32(ageEntreParUtilisateurEnTexte);
-ageBis = ageConvertiEnNombre;
+//Console.Write("Quel est ton age ? ");
+//string ageEntreParUtilisateurEnTexte = Console.ReadLine();
+//int ageConvertiEnNombre = Convert.ToInt32(ageEntreParUtilisateurEnTexte);
+//ageBis = ageConvertiEnNombre;
 
-Console.Write("Quel est ton salaire ? ");
-salaireBis = Convert.ToInt32(Console.ReadLine());
+//Console.Write("Quel est ton salaire ? ");
+//salaireBis = Convert.ToInt32(Console.ReadLine());
 
-Console.Write("Quel est ton prénom ? ");
-prenomBis = Console.ReadLine();
+//Console.Write("Quel est ton prénom ? ");
+//prenomBis = Console.ReadLine();
 
-Console.Write("Quel est ton nom de famille ? ");
-nomDeFamilleBis = Console.ReadLine();
+//Console.Write("Quel est ton nom de famille ? ");
+//nomDeFamilleBis = Console.ReadLine();
 
-Console.WriteLine($"Bonjour, tu t'appelles {prenomBis} {nomDeFamilleBis}, tu as {ageBis} ans et tu touches un salaire de {salaireBis} euros par ans !");
+//Console.WriteLine($"Bonjour, tu t'appelles {prenomBis} {nomDeFamilleBis}, tu as {ageBis} ans et tu touches un salaire de {salaireBis} euros par ans !");
 
 #endregion
 
@@ -109,5 +109,50 @@ var random = new Random();
 // On va faire usage de cette méthode pour générer notre nombre via les deux bords (attention, le bord supérieur est exclu)
 
 int nbAleatoireEntre0Et10 = random.Next(nbMin, nbMax + 1);
+
+#endregion
+
+#region Parsing 
+
+short shortValue = 203;
+int intValue = shortValue;
+
+int intValue2 = 200000;
+short shortValue2 = (short) intValue2;
+
+Console.WriteLine("Short value : "+  shortValue2);
+
+string stringValue = "25";
+//int ageFromString = int.Parse(stringValue);
+int ageFromString = Convert.ToInt32(stringValue);
+Console.WriteLine("ageFromString : " + ageFromString);
+
+//string stringValue2 = "vingt cinq";
+//int ageFromString2 = int.Parse(stringValue2);
+////int ageFromString2 = Convert.ToInt32(stringValue);
+//Console.WriteLine("ageFromString : " + ageFromString2);
+
+
+bool compatible = 21 is int;
+bool compatibleString = 21 is string;
+if( compatible)
+{
+    Console.WriteLine("21 est compatible avec les ints");
+}
+
+// compatibleString == false
+if(!compatibleString)
+{
+  Console.WriteLine("21 n'est pas compatible avec string");
+}
+
+bool compatible2 = 21 is int varint;
+varint += 5;
+Console.WriteLine("21 dans varInt : "+ varint);
+
+int? varInt2 = 21 as int?;
+//string? varString2 = 21 as string?;
+
+Console.WriteLine("21 dans varInt2 :" + varInt2);
 
 #endregion

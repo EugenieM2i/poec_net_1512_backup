@@ -1,18 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{290E663F-D6C0-4034-B9BE-6AC247353A80}|LesBoucles\\LesBoucles.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\.net\\solutioncours\\lesboucles\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{290E663F-D6C0-4034-B9BE-6AC247353A80}|LesBoucles\\LesBoucles.csproj|solutionrelative:lesboucles\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3576CC48-14B7-55DA-B952-20A77618CEDB}|ManipVariables\\ManipVariables.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\.net\\solutioncours\\manipvariables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3576CC48-14B7-55DA-B952-20A77618CEDB}|ManipVariables\\ManipVariables.csproj|solutionrelative:manipvariables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1DC78296-6701-4E25-A4D0-5E6FDABD445E}|StructControle\\StructControle.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\.net\\solutioncours\\structcontrole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1DC78296-6701-4E25-A4D0-5E6FDABD445E}|StructControle\\StructControle.csproj|solutionrelative:structcontrole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C805D4E9-BA22-40C4-B98F-D0FE6A679EA3}|Tableaux\\Tableaux.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\.net\\solutioncours\\tableaux\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C805D4E9-BA22-40C4-B98F-D0FE6A679EA3}|Tableaux\\Tableaux.csproj|solutionrelative:tableaux\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,39 +20,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\LesBoucles\\Program.cs",
-              "RelativeDocumentMoniker": "LesBoucles\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\LesBoucles\\Program.cs",
-              "RelativeToolTip": "LesBoucles\\Program.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAAAFsAAAAPAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\Tableaux\\Program.cs",
+              "RelativeDocumentMoniker": "Tableaux\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\SolutionCours\\Tableaux\\Program.cs",
+              "RelativeToolTip": "Tableaux\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T13:32:31.711Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\StructControle\\Program.cs",
-              "RelativeDocumentMoniker": "StructControle\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\StructControle\\Program.cs",
-              "RelativeToolTip": "StructControle\\Program.cs",
-              "ViewState": "AgIAAKEAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T12:36:25.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\ManipVariables\\Program.cs",
-              "RelativeDocumentMoniker": "ManipVariables\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\.NET\\SolutionCours\\ManipVariables\\Program.cs",
-              "RelativeToolTip": "ManipVariables\\Program.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAAAGwAAAB7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T09:13:27.212Z",
+              "WhenOpened": "2026-01-05T14:00:09.775Z",
               "EditorCaption": ""
             }
           ]

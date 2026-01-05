@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StructControle")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+feef9ddf8e36458ed2b95da6b1011a3173b4b79e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37daa9a0c3f33a55a34a443c6c6f47fa4101caef")]
 [assembly: System.Reflection.AssemblyProductAttribute("StructControle")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StructControle")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
