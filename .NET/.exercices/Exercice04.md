@@ -16,7 +16,6 @@ Créez un programme qui permet de :
 
 ### Partie 2 : Fonctions à implémenter
 
-Vous devez créer les fonctions suivantes (toutes avec le mot-clé `static`) :
 
 1. **`double CalculerValeurStock(double[] prix, int[] quantites)`**
    - Calcule la valeur totale du stock (prix × quantité pour chaque produit)
