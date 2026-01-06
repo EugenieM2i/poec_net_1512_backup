@@ -1,71 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{C88D90F4-BE55-4E21-9609-F25B80E39050}|Exercice3\\Exercice3.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\.net\\.exercices\\correction\\exercice3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C88D90F4-BE55-4E21-9609-F25B80E39050}|Exercice3\\Exercice3.csproj|solutionrelative:exercice3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{684BDD59-1AF0-18E1-2924-2DF88EF97121}|Correction\\Correction.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\.net\\.exercices\\correction\\correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{684BDD59-1AF0-18E1-2924-2DF88EF97121}|Correction\\Correction.csproj|solutionrelative:correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DA51CC1B-B313-40E8-A28C-A31B76FF675F}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\.net\\.exercices\\correction\\exercice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DA51CC1B-B313-40E8-A28C-A31B76FF675F}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 1,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Correction\\Program.cs",
-              "RelativeDocumentMoniker": "Correction\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Correction\\Program.cs",
-              "RelativeToolTip": "Correction\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T10:19:08.675Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Exercice3\\Program.cs",
-              "RelativeDocumentMoniker": "Exercice3\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Exercice3\\Program.cs",
-              "RelativeToolTip": "Exercice3\\Program.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAhwGwAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T10:16:59.381Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Exercice2\\Program.cs",
-              "RelativeDocumentMoniker": "Exercice2\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\.NET\\.exercices\\Correction\\Exercice2\\Program.cs",
-              "RelativeToolTip": "Exercice2\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T09:59:29.885Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }
