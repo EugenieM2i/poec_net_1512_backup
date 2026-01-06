@@ -1,7 +1,4 @@
-﻿
-using System;
-
-Console.WriteLine("Entrer votre Nom :");
+﻿Console.WriteLine("Entrer votre Nom :");
 string? Nom = Console.ReadLine();
 
 Console.WriteLine("Entrer votre Prenom :");
