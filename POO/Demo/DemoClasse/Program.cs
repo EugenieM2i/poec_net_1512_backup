@@ -13,3 +13,5 @@ dino3.AfficheDino();
 dino1.Voler();
 dino2.Voler();
 dino3.Voler();
+
+Dinosaure.AfficherNombreDinosaure();

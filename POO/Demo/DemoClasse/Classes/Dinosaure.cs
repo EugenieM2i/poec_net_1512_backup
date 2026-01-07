@@ -2,6 +2,7 @@
 
 public class Dinosaure
 {
+    private static int _nombreDisosaure = 0;
     
     private int _age;
     private string _nom;
@@ -60,15 +61,15 @@ public class Dinosaure
     public double Poids { get; protected set; }
     
     #endregion
-
-
+    
     #region Constructeur
     
     public Dinosaure()
     {
+        _nombreDisosaure++;
     }
 
-    public Dinosaure(string nom, int age)
+    public Dinosaure(string nom, int age):this()
     {
         Nom = nom;
         Age = age;  
@@ -76,12 +77,12 @@ public class Dinosaure
         PeutVoler = false;
         Poids = 1000;
     }
-    
-    public Dinosaure(int age, string Nom, int nombrePattes, bool peutVoler, string regimeALimentaire, double poids)
+
+    public Dinosaure(int age, string Nom, int nombrePattes, bool peutVoler, string regimeALimentaire,double poids) : this(Nom,age)
     {
-        Age = age;
-        //exemple utilisation this
-        this.Nom = Nom;
+        // Age = age;
+        // //exemple utilisation this
+        // this.Nom = Nom;
         NombrePattes = nombrePattes;
         PeutVoler = peutVoler;
         RegimeALimentaire = regimeALimentaire;
@@ -97,16 +98,28 @@ public class Dinosaure
         Console.WriteLine($"nom : {Nom} | Age {Age} | Nombre de pattes : {NombrePattes} |  Peux Voler : {PeutVoler} | regime Alimentaire : {RegimeALimentaire} | Poids : {Poids}");
     }
 
-    public void Voler()
+    /// <summary>
+    /// Methode pour savoir si un dinosaure peut voler
+    /// </summary>
+    /// <returns>Boolean qui nous dis s'il peut voler ou non</returns>
+    public bool Voler()
     {
         if (PeutVoler)
         {
+            
             Console.WriteLine("Je vole");
+            return true;
         }
         else
         {
-            Console.WriteLine("Je ne suis pas capable de voler");  
+            Console.WriteLine("Je ne suis pas capable de voler");
+            return false;
         }
+    }
+
+    public static void AfficherNombreDinosaure()
+    {
+        Console.WriteLine($"Nous avons {_nombreDisosaure} dinosaures.");
     }
 
     #endregion
