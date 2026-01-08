@@ -1,13 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.1.11312.151 d18.0
+VisualStudioVersion = 18.1.11312.151
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo01Classe", "DemoClasse\Demo01Classe.csproj", "{0DCF6FD3-0A2D-4074-AA58-16AFC57398CC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo02Polymorphisme", "DemoPolymorphisme\Demo02Polymorphisme.csproj", "{D0C230FD-8108-463B-9C6F-69CC2AB37844}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo03Heritage", "DemoHeritage\Demo03Heritage.csproj", "{732C41CA-CD87-44C4-8698-42F890773AE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo04Abstraction", "Demo04Abstraction\Demo04Abstraction.csproj", "{6B02874C-161B-407B-B13B-3E11D965E7C7}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +29,10 @@ Global
 		{732C41CA-CD87-44C4-8698-42F890773AE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{732C41CA-CD87-44C4-8698-42F890773AE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{732C41CA-CD87-44C4-8698-42F890773AE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B02874C-161B-407B-B13B-3E11D965E7C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B02874C-161B-407B-B13B-3E11D965E7C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B02874C-161B-407B-B13B-3E11D965E7C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B02874C-161B-407B-B13B-3E11D965E7C7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

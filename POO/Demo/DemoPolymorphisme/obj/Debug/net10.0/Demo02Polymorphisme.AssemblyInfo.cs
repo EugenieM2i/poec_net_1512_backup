@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Demo02Polymorphisme")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ddb795bda0f333388757fcb366c1e3d6b4870fb6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4ac6d0e2798656bf2192d37727eb7a6f8ff0043b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Demo02Polymorphisme")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Demo02Polymorphisme")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
