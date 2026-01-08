@@ -3,28 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{758809FE-A790-49F7-9BD9-A3E567C80B7E}|CorrectionExoSalarie\\CorrectionExoSalarie.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexosalarie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{758809FE-A790-49F7-9BD9-A3E567C80B7E}|CorrectionExoSalarie\\CorrectionExoSalarie.csproj|solutionrelative:correctionexosalarie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexocommercial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|solutionrelative:correctionexocommercial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{758809FE-A790-49F7-9BD9-A3E567C80B7E}|CorrectionExoSalarie\\CorrectionExoSalarie.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexosalarie\\classes\\salarie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{758809FE-A790-49F7-9BD9-A3E567C80B7E}|CorrectionExoSalarie\\CorrectionExoSalarie.csproj|solutionrelative:correctionexosalarie\\classes\\salarie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexocommercial\\classes\\salarie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|solutionrelative:correctionexocommercial\\classes\\salarie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexopendu\\classes\\generateurmot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|solutionrelative:correctionexopendu\\classes\\generateurmot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexopendu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|solutionrelative:correctionexopendu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexopendu\\classes\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|solutionrelative:correctionexopendu\\classes\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexopendu\\classes\\pendu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{47EA64D8-4790-4D12-9D37-6590974E9D36}|CorrectionExoPendu\\CorrectionExoPendu.csproj|solutionrelative:correctionexopendu\\classes\\pendu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexocommercial\\classes\\commercial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89943DE6-2F7B-450F-8ED2-54F88932E62E}|CorrectionExoCommercial\\CorrectionExoCommercial.csproj|solutionrelative:correctionexocommercial\\classes\\commercial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,84 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GenerateurMot.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\GenerateurMot.cs",
-              "RelativeDocumentMoniker": "CorrectionExoPendu\\Classes\\GenerateurMot.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\GenerateurMot.cs",
-              "RelativeToolTip": "CorrectionExoPendu\\Classes\\GenerateurMot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T09:01:53.277Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Ihm.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\Ihm.cs",
-              "RelativeDocumentMoniker": "CorrectionExoPendu\\Classes\\Ihm.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\Ihm.cs",
-              "RelativeToolTip": "CorrectionExoPendu\\Classes\\Ihm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T08:34:31.304Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Pendu.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\Pendu.cs",
-              "RelativeDocumentMoniker": "CorrectionExoPendu\\Classes\\Pendu.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Classes\\Pendu.cs",
-              "RelativeToolTip": "CorrectionExoPendu\\Classes\\Pendu.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T08:34:08.447Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Program.cs",
-              "RelativeDocumentMoniker": "CorrectionExoPendu\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoPendu\\Program.cs",
-              "RelativeToolTip": "CorrectionExoPendu\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T08:32:51.989Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Salarie.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoSalarie\\Classes\\Salarie.cs",
-              "RelativeDocumentMoniker": "CorrectionExoSalarie\\Classes\\Salarie.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoSalarie\\Classes\\Salarie.cs",
-              "RelativeToolTip": "CorrectionExoSalarie\\Classes\\Salarie.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAbAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Classes\\Salarie.cs",
+              "RelativeDocumentMoniker": "CorrectionExoCommercial\\Classes\\Salarie.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Classes\\Salarie.cs",
+              "RelativeToolTip": "CorrectionExoCommercial\\Classes\\Salarie.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T08:05:21.875Z",
+              "WhenOpened": "2026-01-08T13:09:33.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Commercial.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Classes\\Commercial.cs",
+              "RelativeDocumentMoniker": "CorrectionExoCommercial\\Classes\\Commercial.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Classes\\Commercial.cs",
+              "RelativeToolTip": "CorrectionExoCommercial\\Classes\\Commercial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:09:33.267Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoSalarie\\Program.cs",
-              "RelativeDocumentMoniker": "CorrectionExoSalarie\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoSalarie\\Program.cs",
-              "RelativeToolTip": "CorrectionExoSalarie\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA9AAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Program.cs",
+              "RelativeDocumentMoniker": "CorrectionExoCommercial\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCommercial\\Program.cs",
+              "RelativeToolTip": "CorrectionExoCommercial\\Program.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAgwAMAAACRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T08:04:12.536Z",
+              "WhenOpened": "2026-01-08T12:51:44.129Z",
               "EditorCaption": ""
             }
           ]

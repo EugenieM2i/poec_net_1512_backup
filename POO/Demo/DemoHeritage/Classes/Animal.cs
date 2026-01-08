@@ -29,7 +29,7 @@ namespace Demo03Heritage.Classes
 
         public override string ToString()
         {
-            return base.GetType()+ $" | Nom : {Nom} | Age : {Age} | Espece : {Espece}";
+            return base.GetType().Name+ $" | Nom : {Nom} | Age : {Age} | Espece : {Espece}";
         }
     }
 }
