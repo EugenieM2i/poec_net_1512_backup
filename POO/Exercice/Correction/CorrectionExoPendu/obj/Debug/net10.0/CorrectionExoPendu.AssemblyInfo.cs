@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorrectionExoPendu")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+943b52af09dddc33013789a509a70e2cac487bce")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c46e621d4c78a9ef4a073b5593b5002501b90c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorrectionExoPendu")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorrectionExoPendu")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
