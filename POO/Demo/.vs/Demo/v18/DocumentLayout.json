@@ -3,20 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo04abstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|solutionrelative:demo04abstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo04abstraction\\classes\\violon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|solutionrelative:demo04abstraction\\classes\\violon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo04abstraction\\classes\\piano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|solutionrelative:demo04abstraction\\classes\\piano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo04abstraction\\classes\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B02874C-161B-407B-B13B-3E11D965E7C7}|Demo04Abstraction\\Demo04Abstraction.csproj|solutionrelative:demo04abstraction\\classes\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|solutionrelative:demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Violon.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Violon.cs",
-              "RelativeDocumentMoniker": "Demo04Abstraction\\Classes\\Violon.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Violon.cs",
-              "RelativeToolTip": "Demo04Abstraction\\Classes\\Violon.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T13:29:21.14Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Piano.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Piano.cs",
-              "RelativeDocumentMoniker": "Demo04Abstraction\\Classes\\Piano.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Piano.cs",
-              "RelativeToolTip": "Demo04Abstraction\\Classes\\Piano.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T13:28:02.201Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Instrument.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Instrument.cs",
-              "RelativeDocumentMoniker": "Demo04Abstraction\\Classes\\Instrument.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Classes\\Instrument.cs",
-              "RelativeToolTip": "Demo04Abstraction\\Classes\\Instrument.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T13:22:24.305Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Program.cs",
-              "RelativeDocumentMoniker": "Demo04Abstraction\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo04Abstraction\\Program.cs",
-              "RelativeToolTip": "Demo04Abstraction\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
+              "RelativeDocumentMoniker": "Demo06Collections\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
+              "RelativeToolTip": "Demo06Collections\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwFYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-08T13:21:53.637Z",
+              "WhenOpened": "2026-01-09T13:36:59.801Z",
               "EditorCaption": ""
             }
           ]
