@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\affichagecomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\affichagecomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\affichagebasique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\affichagebasique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\iaffichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\iaffichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|solutionrelative:demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -20,11 +36,63 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Program.cs",
+              "RelativeDocumentMoniker": "DemoInterface\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Program.cs",
+              "RelativeToolTip": "DemoInterface\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:25:50.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AffichageComplet.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageComplet.cs",
+              "RelativeDocumentMoniker": "DemoInterface\\Classes\\AffichageComplet.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageComplet.cs",
+              "RelativeToolTip": "DemoInterface\\Classes\\AffichageComplet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:25:18.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AffichageBasique.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageBasique.cs",
+              "RelativeDocumentMoniker": "DemoInterface\\Classes\\AffichageBasique.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageBasique.cs",
+              "RelativeToolTip": "DemoInterface\\Classes\\AffichageBasique.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:24:02.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAffichage.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\IAffichage.cs",
+              "RelativeDocumentMoniker": "DemoInterface\\Classes\\IAffichage.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\IAffichage.cs",
+              "RelativeToolTip": "DemoInterface\\Classes\\IAffichage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T14:22:59.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
               "RelativeDocumentMoniker": "Demo06Collections\\Program.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
               "RelativeToolTip": "Demo06Collections\\Program.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAqwFYAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAHIAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-09T13:36:59.801Z",
               "EditorCaption": ""
