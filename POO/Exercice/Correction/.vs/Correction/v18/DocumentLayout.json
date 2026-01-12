@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|solutionrelative:correctionexointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexointerface\\classe\\paypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|solutionrelative:correctionexointerface\\classe\\paypal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexointerface\\classe\\cartedecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|solutionrelative:correctionexointerface\\classe\\cartedecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexointerface\\classe\\ipayement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBAA343B-C668-41E1-A8AD-AE7B53C49316}|CorrectionExoInterface\\CorrectionExoInterface.csproj|solutionrelative:correctionexointerface\\classe\\ipayement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{54494526-1B6D-47E3-B1F8-00B453EE7E1C}|CorrectionExoCompteBancaire\\CorrectionExoCompteBancaire.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\exercice\\correction\\correctionexocomptebancaire\\classes\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{54494526-1B6D-47E3-B1F8-00B453EE7E1C}|CorrectionExoCompteBancaire\\CorrectionExoCompteBancaire.csproj|solutionrelative:correctionexocomptebancaire\\classes\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -46,11 +62,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
+              "Title": "Paypal.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\Paypal.cs",
+              "RelativeDocumentMoniker": "CorrectionExoInterface\\Classe\\Paypal.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\Paypal.cs",
+              "RelativeToolTip": "CorrectionExoInterface\\Classe\\Paypal.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIAxwB0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:39:38.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarteDeCredit.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\CarteDeCredit.cs",
+              "RelativeDocumentMoniker": "CorrectionExoInterface\\Classe\\CarteDeCredit.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\CarteDeCredit.cs",
+              "RelativeToolTip": "CorrectionExoInterface\\Classe\\CarteDeCredit.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA6wA8AAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:35:14.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPayement.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\IPayement.cs",
+              "RelativeDocumentMoniker": "CorrectionExoInterface\\Classe\\IPayement.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Classe\\IPayement.cs",
+              "RelativeToolTip": "CorrectionExoInterface\\Classe\\IPayement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:33:20.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Program.cs",
+              "RelativeDocumentMoniker": "CorrectionExoInterface\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoInterface\\Program.cs",
+              "RelativeToolTip": "CorrectionExoInterface\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:32:08.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Program.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Program.cs",
@@ -58,25 +126,24 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T11:07:25.061Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T11:07:25.061Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Ihm.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Ihm.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Ihm.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Ihm.cs",
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Ihm.cs",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAmwJ4AAABwAAAAAAAAAA==",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAAwKQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-09T10:36:47.068Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "CompteEpargne.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Compte\\CompteEpargne.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteEpargne.cs",
@@ -84,12 +151,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteEpargne.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAowCEAAACHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:35:23.374Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:35:23.374Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "CompteCourant.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Compte\\CompteCourant.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteCourant.cs",
@@ -97,12 +163,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteCourant.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:33:45.919Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:33:45.919Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "CompteBancaire.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Compte\\CompteBancaire.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteBancaire.cs",
@@ -110,12 +175,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Compte\\CompteBancaire.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAIwB0AAAB7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:33:21.619Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:33:21.619Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Statut.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Statut.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Statut.cs",
@@ -123,12 +187,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Statut.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:27:19.932Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:27:19.932Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Operation.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Operation.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Operation.cs",
@@ -136,12 +199,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Operation.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAQwA4AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:22:15.658Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:22:15.658Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "Client.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Client.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Client.cs",
@@ -149,12 +211,11 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Client.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAswBoAAACiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:19:13.956Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:19:13.956Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "ComptePayant.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Exercice\\Correction\\CorrectionExoCompteBancaire\\Classes\\Compte\\ComptePayant.cs",
               "RelativeDocumentMoniker": "CorrectionExoCompteBancaire\\Classes\\Compte\\ComptePayant.cs",
@@ -162,8 +223,7 @@
               "RelativeToolTip": "CorrectionExoCompteBancaire\\Classes\\Compte\\ComptePayant.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAowAoAAACaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T10:18:37.115Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T10:18:37.115Z"
             }
           ]
         }

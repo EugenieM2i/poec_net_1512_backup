@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorrectionExoCompteBancaire")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c46e621d4c78a9ef4a073b5593b5002501b90c1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebf79103ddffd4a5bc850b3359c238246d6a6e17")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorrectionExoCompteBancaire")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorrectionExoCompteBancaire")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
