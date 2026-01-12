@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo07exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|solutionrelative:demo07exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\affichagecomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\affichagecomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo07exception\\classe\\compte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|solutionrelative:demo07exception\\classe\\compte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\affichagebasique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\affichagebasique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo07exception\\exceptions\\soldeinsuffisantexceptiont.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|solutionrelative:demo07exception\\exceptions\\soldeinsuffisantexceptiont.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demointerface\\classes\\iaffichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C4E9F88D-DEAA-4D12-BD36-B88563903150}|DemoInterface\\Demo05Interface.csproj|solutionrelative:demointerface\\classes\\iaffichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}|Demo06Collections\\Demo06Collections.csproj|solutionrelative:demo06collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|c:\\users\\administrateur\\documents\\poec_net_1512\\poo\\demo\\demo07exception\\exceptions\\montantnegatifexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6626E62-12E6-4F76-8781-FEA065A7EE66}|Demo07Exception\\Demo07Exception.csproj|solutionrelative:demo07exception\\exceptions\\montantnegatifexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Program.cs",
-              "RelativeDocumentMoniker": "DemoInterface\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Program.cs",
-              "RelativeToolTip": "DemoInterface\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABRAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "MontantNegatifException.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Exceptions\\MontantNegatifException.cs",
+              "RelativeDocumentMoniker": "Demo07Exception\\Exceptions\\MontantNegatifException.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Exceptions\\MontantNegatifException.cs",
+              "RelativeToolTip": "Demo07Exception\\Exceptions\\MontantNegatifException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T14:25:50.162Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AffichageComplet.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageComplet.cs",
-              "RelativeDocumentMoniker": "DemoInterface\\Classes\\AffichageComplet.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageComplet.cs",
-              "RelativeToolTip": "DemoInterface\\Classes\\AffichageComplet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T14:25:18.998Z",
+              "WhenOpened": "2026-01-12T10:11:35.831Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AffichageBasique.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageBasique.cs",
-              "RelativeDocumentMoniker": "DemoInterface\\Classes\\AffichageBasique.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\AffichageBasique.cs",
-              "RelativeToolTip": "DemoInterface\\Classes\\AffichageBasique.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Title": "SoldeInsuffisantExceptiont.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Exceptions\\SoldeInsuffisantExceptiont.cs",
+              "RelativeDocumentMoniker": "Demo07Exception\\Exceptions\\SoldeInsuffisantExceptiont.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Exceptions\\SoldeInsuffisantExceptiont.cs",
+              "RelativeToolTip": "Demo07Exception\\Exceptions\\SoldeInsuffisantExceptiont.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T14:24:02.201Z",
+              "WhenOpened": "2026-01-12T10:04:27.834Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IAffichage.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\IAffichage.cs",
-              "RelativeDocumentMoniker": "DemoInterface\\Classes\\IAffichage.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\DemoInterface\\Classes\\IAffichage.cs",
-              "RelativeToolTip": "DemoInterface\\Classes\\IAffichage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACIAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Compte.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Classe\\Compte.cs",
+              "RelativeDocumentMoniker": "Demo07Exception\\Classe\\Compte.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Classe\\Compte.cs",
+              "RelativeToolTip": "Demo07Exception\\Classe\\Compte.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswA0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T14:22:59.965Z",
+              "WhenOpened": "2026-01-12T09:24:34.418Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
-              "RelativeDocumentMoniker": "Demo06Collections\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo06Collections\\Program.cs",
-              "RelativeToolTip": "Demo06Collections\\Program.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAAAHIAAABJAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Program.cs",
+              "RelativeDocumentMoniker": "Demo07Exception\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\poec_net_1512\\POO\\Demo\\Demo07Exception\\Program.cs",
+              "RelativeToolTip": "Demo07Exception\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwEAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T13:36:59.801Z",
+              "WhenOpened": "2026-01-12T09:09:24.558Z",
               "EditorCaption": ""
             }
           ]

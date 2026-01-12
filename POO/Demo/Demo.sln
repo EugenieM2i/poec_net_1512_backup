@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo05Interface", "DemoInte
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo06Collections", "Demo06Collections\Demo06Collections.csproj", "{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo07Exception", "Demo07Exception\Demo07Exception.csproj", "{C6626E62-12E6-4F76-8781-FEA065A7EE66}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E7D6DE6-966B-4F4B-80BD-AA862C9FD156}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6626E62-12E6-4F76-8781-FEA065A7EE66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6626E62-12E6-4F76-8781-FEA065A7EE66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6626E62-12E6-4F76-8781-FEA065A7EE66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6626E62-12E6-4F76-8781-FEA065A7EE66}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
