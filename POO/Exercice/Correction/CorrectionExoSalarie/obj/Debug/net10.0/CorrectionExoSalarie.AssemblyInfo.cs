@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorrectionExoSalarie")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebf79103ddffd4a5bc850b3359c238246d6a6e17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d693ad9a90c65f45d1201b9e9543785f9669dba7")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorrectionExoSalarie")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorrectionExoSalarie")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

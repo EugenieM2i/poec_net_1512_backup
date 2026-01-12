@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorrectionExoCompteBancaire
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorrectionExoInterface", "CorrectionExoInterface\CorrectionExoInterface.csproj", "{FBAA343B-C668-41E1-A8AD-AE7B53C49316}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorrectionExoException", "CorrectionExoException\CorrectionExoException.csproj", "{957FAEAA-A2F4-4D68-B484-C36A4C6CAFDA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{FBAA343B-C668-41E1-A8AD-AE7B53C49316}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FBAA343B-C668-41E1-A8AD-AE7B53C49316}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FBAA343B-C668-41E1-A8AD-AE7B53C49316}.Release|Any CPU.Build.0 = Release|Any CPU
+		{957FAEAA-A2F4-4D68-B484-C36A4C6CAFDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{957FAEAA-A2F4-4D68-B484-C36A4C6CAFDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{957FAEAA-A2F4-4D68-B484-C36A4C6CAFDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{957FAEAA-A2F4-4D68-B484-C36A4C6CAFDA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
