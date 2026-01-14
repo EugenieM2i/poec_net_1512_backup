@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TpBilleterie")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53a410963813c98904c742113de8bf3f37753e83")]
 [assembly: System.Reflection.AssemblyProductAttribute("TpBilleterie")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TpBilleterie")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
