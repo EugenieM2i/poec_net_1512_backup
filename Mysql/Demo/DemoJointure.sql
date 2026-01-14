@@ -35,4 +35,16 @@ VALUES
 SELECT c.first_name, c.last_name,c.city,a.abonnement_type
 FROM Clients as c
 INNER JOIN Abonnements as a
-ON c.id = a.client_id
+ON c.id = a.client_id;
+
+SELECT c.first_name, c.last_name,c.city,a.abonnement_type
+FROM Clients as c
+LEFT JOIN Abonnements as a
+On c.id = a.client_id
+
+UNION
+
+SELECT c.first_name, c.last_name,c.city,a.abonnement_type
+FROM Clients as c
+RIGHT JOIN Abonnements as a
+On c.id = a.client_id;
