@@ -3,60 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\produit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\produit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\produit\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\produit\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\produit\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\produit\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\produit\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\produit\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\controllers\\produitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\controllers\\produitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\services\\produitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\services\\produitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\services\\iproduitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\services\\iproduitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\repositories\\produitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\repositories\\produitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\viewmodels\\produitformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\viewmodels\\produitformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\extensions\\produitmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\extensions\\produitmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\repositories\\iproduitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\repositories\\iproduitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\viewmodels\\produitlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\viewmodels\\produitlistitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\viewmodels\\produitdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\viewmodels\\produitdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|c:\\users\\administrateur\\desktop\\formation asp .net mvc core\\06-tp\\tp_asp.netmvc\\tp_asp.netmvc\\data\\dbfake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{567B34F0-780F-001D-616D-FC5A8041DC70}|TP_asp.netMVC\\TP_asp.netMVC.csproj|solutionrelative:tp_asp.netmvc\\data\\dbfake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,188 +38,91 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Edit.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Produit\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Edit.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Produit\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T11:39:17.212Z",
-              "EditorCaption": ""
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Program.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Program.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:08:02.258Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Create.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Produit\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Create.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Produit\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T11:38:34.607Z",
-              "EditorCaption": ""
+              "Title": "ProduitService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Services\\ProduitService.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Services\\ProduitService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Services\\ProduitService.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Services\\ProduitService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T14:01:02.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProduitService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Services\\IProduitService.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Services\\IProduitService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Services\\IProduitService.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Services\\IProduitService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:58:37.504Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Details.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Produit\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Details.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Produit\\Details.cshtml",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGgAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T11:37:25.356Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T11:34:14.333Z",
-              "EditorCaption": ""
+              "Title": "ProduitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Repositories\\ProduitRepository.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Repositories\\ProduitRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Repositories\\ProduitRepository.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Repositories\\ProduitRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:32:48.207Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T11:32:03.574Z",
-              "EditorCaption": ""
+              "Title": "IProduitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Repositories\\IProduitRepository.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Repositories\\IProduitRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Repositories\\IProduitRepository.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Repositories\\IProduitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:23:56.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbFake.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Data\\DbFake.cs",
+              "RelativeDocumentMoniker": "TP_asp.netMVC\\Data\\DbFake.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Data\\DbFake.cs",
+              "RelativeToolTip": "TP_asp.netMVC\\Data\\DbFake.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAQwD0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:11:17.512Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Index.cshtml",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Views\\Produit\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Views\\Produit\\Index.cshtml",
-              "RelativeToolTip": "TP_asp.netMVC\\Views\\Produit\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T10:46:22.227Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "ProduitController.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Controllers\\ProduitController.cs",
               "RelativeDocumentMoniker": "TP_asp.netMVC\\Controllers\\ProduitController.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Controllers\\ProduitController.cs",
               "RelativeToolTip": "TP_asp.netMVC\\Controllers\\ProduitController.cs",
-              "ViewState": "AgIAAJwAAAAAAAAAAAAmwLIAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:41:20.064Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ProduitMappingExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Extensions\\ProduitMappingExtensions.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Extensions\\ProduitMappingExtensions.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Extensions\\ProduitMappingExtensions.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\Extensions\\ProduitMappingExtensions.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowDIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:35:44.364Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProduitListItemViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitListItemViewModel.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\ViewModels\\ProduitListItemViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitListItemViewModel.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\ViewModels\\ProduitListItemViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:30:50.098Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ProduitDetailsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitDetailsViewModel.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\ViewModels\\ProduitDetailsViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitDetailsViewModel.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\ViewModels\\ProduitDetailsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:29:06.077Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProduitFormViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitFormViewModel.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\ViewModels\\ProduitFormViewModel.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\ViewModels\\ProduitFormViewModel.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\ViewModels\\ProduitFormViewModel.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA1wB8AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:25:09.821Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Produit.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Models\\Produit.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Models\\Produit.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Models\\Produit.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\Models\\Produit.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:20:40.674Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Categorie.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Models\\Categorie.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Models\\Categorie.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Models\\Categorie.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\Models\\Categorie.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T10:20:17.287Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "TP_asp.netMVC\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\Formation Asp .net mvc core\\06-TP\\TP_asp.netMVC\\TP_asp.netMVC\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "TP_asp.netMVC\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T07:54:30.43Z",
+              "WhenOpened": "2026-01-28T13:10:47.097Z",
               "EditorCaption": ""
             }
           ]

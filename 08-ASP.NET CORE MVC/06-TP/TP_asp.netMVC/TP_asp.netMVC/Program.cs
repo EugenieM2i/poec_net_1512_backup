@@ -1,7 +1,13 @@
+using TP_asp.netMVC.Repositories;
+using TP_asp.netMVC.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddScoped<IProduitRepository, ProduitRepository>();
+builder.Services.AddScoped<IProduitService, ProduitService>();
 
 var app = builder.Build();
 
