@@ -1,5 +1,6 @@
 ﻿using Articles.Api.Dtos;
 using Articles.Api.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -15,7 +16,9 @@ namespace Articles.Api.Controllers
         {
             _service = service;
         }
-
+        //Tout le monde peut y acceder
+        // Meme sans token meme sans compte
+        // Pas besoin de l'attribut [Authorize]
         [HttpGet]
         public ActionResult<List<ArticleDto>> GetAll([FromQuery] int? auteurId)
         {
@@ -42,6 +45,10 @@ namespace Articles.Api.Controllers
             return Ok(article);
         }
 
+        // Il faut un token jwt valide pour créer
+        //Pas donner de role donc n'importe quel role peux acceder
+        //Sans token => 401 Unauthorized
+        [Authorize] 
         [HttpPost]
         public ActionResult<ArticleDto> Create([FromBody] ArticleCreateDto dto)
         {
@@ -54,6 +61,7 @@ namespace Articles.Api.Controllers
             return CreatedAtAction(nameof(GetById), new { Id = articleCree.Id }, articleCree);
         }
 
+        [Authorize]
         [HttpPut("{id}")]
         public IActionResult Update([FromRoute] int id, [FromBody] ArticleUpdateDto dto)
         {
@@ -69,6 +77,10 @@ namespace Articles.Api.Controllers
         
         }
 
+        //Token JWT valide + Claim Role = Admin
+        //un user connecté mais autorisé => 403 Forbidden
+        // Un user qui n'a pas de token => 401 Unauthorized
+        [Authorize(Roles ="Admin")] // Admin uniquement
         [HttpDelete("{id}")]
         public IActionResult Delete([FromRoute] int id)
         {

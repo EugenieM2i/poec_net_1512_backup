@@ -4,7 +4,7 @@ namespace Articles.Api.Data
 {
     public static class DbFake
     {
-        public static List<Utilisateur> Utilisateurs {  get; set; } = new()
+        public static List<Utilisateur> Utilisateurs { get; set; } = new()
         {
             new()
             {
@@ -21,7 +21,7 @@ namespace Articles.Api.Data
                 MotDePasse ="user123",
                 Role="User" // peut lire + créer mais pas supprimer
             }
-        }
+        };
         public static List<Auteur> Auteurs { get; set; } = new()
         {
             new() { Id = 1, Nom = "Hugo", Prenom = "Victor" },

@@ -32,6 +32,7 @@ namespace Articles.Api.Controllers
             return Ok(auteur);
         }
 
+        [HttpPost]
         public ActionResult<AuteurDto> Create([FromBody] AuteurCreateDto dto)
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);

@@ -44,6 +44,7 @@ namespace Articles.Api.Controllers
 
         }
 
+        [HttpGet]
         public IActionResult GetAncienMode(int id)
         {
             try
