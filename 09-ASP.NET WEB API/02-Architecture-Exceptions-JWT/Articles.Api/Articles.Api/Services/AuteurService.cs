@@ -21,6 +21,11 @@ namespace Articles.Api.Services
             return auteur.ToAuteurDto();
         }
 
+        public bool Delete(int id)
+        {
+            throw new NotImplementedException();
+        }
+
         public List<AuteurDto> GetAll()
         {
             return _repository.GetAll().Select(a=> a.ToAuteurDto()).ToList();
@@ -31,6 +36,11 @@ namespace Articles.Api.Services
             var auteur = _repository.GetById(id);
 
             return auteur?.ToAuteurDto();
+        }
+
+        public bool Update(int id, AuteurCreateDto dto)
+        {
+            throw new NotImplementedException();
         }
     }
 }

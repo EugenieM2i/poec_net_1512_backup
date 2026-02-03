@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "02dtofHSpYg=",
+  "dgSpecHash": "9vzd5mYimwo=",
   "success": true,
   "projectFilePath": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\02-Architecture-Exceptions-JWT\\Articles.Api\\Articles.Api\\Articles.Api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Administrateur\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Administrateur\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.2\\microsoft.aspnetcore.authentication.jwtbearer.10.0.2.nupkg.sha512",
     "C:\\Users\\Administrateur\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
     "C:\\Users\\Administrateur\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.0.1\\microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",

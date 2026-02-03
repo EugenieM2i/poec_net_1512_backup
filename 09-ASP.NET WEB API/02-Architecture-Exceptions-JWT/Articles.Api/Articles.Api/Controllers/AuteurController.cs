@@ -1,5 +1,6 @@
 ﻿using Articles.Api.Dtos;
 using Articles.Api.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -41,5 +42,24 @@ namespace Articles.Api.Controllers
 
             return CreatedAtAction(nameof(GetById), new { id = auteurCree.Id }, auteurCree);
         }
+
+        [Authorize]
+        [HttpPut("{id}")]
+        public IActionResult Update([FromRoute] int id, [FromBody] AuteurCreateDto dto)
+        {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+
+            _service.Update(id, dto);
+            return NoContent();
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpDelete("{id}")]
+        public IActionResult Delete([FromRoute] int id)
+        {
+            _service.Delete(id);
+            return NoContent();
+        }
+
     }
 }

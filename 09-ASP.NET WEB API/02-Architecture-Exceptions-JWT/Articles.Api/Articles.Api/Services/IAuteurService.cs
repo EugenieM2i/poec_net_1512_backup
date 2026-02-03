@@ -7,5 +7,8 @@ namespace Articles.Api.Services
         List<AuteurDto> GetAll();
         AuteurDto? GetById(int id);
         AuteurDto Add(AuteurCreateDto dto);
+        bool Update(int id, AuteurCreateDto dto);
+        bool Delete(int id);
+
     }
 }

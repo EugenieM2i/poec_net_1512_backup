@@ -1,7 +1,9 @@
 ﻿using Articles.Api.Dtos;
 using Articles.Api.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using System.Security.Claims;
 
 namespace Articles.Api.Controllers
 {
@@ -36,5 +38,37 @@ namespace Articles.Api.Controllers
 
             return Ok(reponse);
         }
+
+        //Retourner les informations de l'utilisateur actuellement connecté
+        //Cette route lit les claims stockés dans le JWT
+        //Le token est automatiquement décodé par le middleware d'authentification
+        [Authorize] //Il faut etre connecté pour accéder à cette route
+        [HttpGet("moi")]
+        public ActionResult<object> GetCurrentUser()
+        {
+            // User : C'est une proprié héritée de controllerBase
+            // Elle contient les claims extraits du jwt par le middlware
+
+            var userId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            var email = User.FindFirst(ClaimTypes.Email)?.Value;
+            var role = User.FindFirst(ClaimTypes.Role)?.Value;
+
+            //Si aucun claim n'est trouvé c'est qu'il y a un probleme avec le token.
+            if(userId == null ||email == null)
+            {
+                throw new UnauthorizedAccessException("Token invalide ou corrompu.");
+            }
+
+            // On retourne un objet anonyme avec les infos de l'utilisateur
+            return Ok(new
+            {
+                Id = int.Parse(userId),
+                Email = email,
+                Role = role,
+                Message = "Vous êtes bien authentifié !"
+            });
+
+        }
+
     }
 }

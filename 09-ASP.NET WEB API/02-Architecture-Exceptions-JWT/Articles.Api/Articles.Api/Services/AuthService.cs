@@ -22,7 +22,7 @@ namespace Articles.Api.Services
         {
             var user = DbFake.Utilisateurs.FirstOrDefault(u=>u.Email == dto.Email);
 
-            if(user == null || user.MotDePasse != dto.Password)
+            if(user == null || !PasswordService.VerifyPassword(dto.Password, user.MotDePasse))
             {
                 throw new UnauthorizedAccessException("Email ou mot de passe incorrect");
             }

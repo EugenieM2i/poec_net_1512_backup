@@ -1,4 +1,5 @@
 ﻿using Articles.Api.Models;
+using Articles.Api.Services;
 
 namespace Articles.Api.Data
 {
@@ -10,7 +11,7 @@ namespace Articles.Api.Data
             {
                 Id=1,
                 Email = "admin@test.com",
-                MotDePasse = "admin123",
+                MotDePasse = PasswordService.HashPassword("admin123"),
                 Role = "Admin" // peut tout faire
             },
 
@@ -18,7 +19,7 @@ namespace Articles.Api.Data
             {
                 Id=2,
                 Email="user@test.com",
-                MotDePasse ="user123",
+                MotDePasse =PasswordService.HashPassword("user123"),
                 Role="User" // peut lire + créer mais pas supprimer
             }
         };

@@ -203,6 +203,43 @@
     ]
   },
   {
+    "ContainingType": "Articles.Api.Controllers.AuteurController",
+    "Method": "Update",
+    "RelativePath": "api/Auteur/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Articles.Api.Dtos.AuteurCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Articles.Api.Controllers.AuteurController",
+    "Method": "Delete",
+    "RelativePath": "api/Auteur/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Articles.Api.Controllers.AuthController",
     "Method": "Login",
     "RelativePath": "api/Auth/login",
@@ -227,6 +264,16 @@
         "StatusCode": 200
       }
     ]
+  },
+  {
+    "ContainingType": "Articles.Api.Controllers.AuthController",
+    "Method": "GetCurrentUser",
+    "RelativePath": "api/Auth/moi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   },
   {
     "ContainingType": "Articles.Api.Controllers.CrashTestcontroller",
