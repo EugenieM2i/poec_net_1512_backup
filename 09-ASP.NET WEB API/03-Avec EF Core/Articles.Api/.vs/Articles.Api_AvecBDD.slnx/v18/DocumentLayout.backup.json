@@ -3,112 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\auteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\auteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\controllers\\auteurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\controllers\\auteurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\auteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\auteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\auteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\auteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\iauteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\iauteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\iauteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\iauteurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\controllers\\crashtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\controllers\\crashtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\auteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\auteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\extensions\\articlemappingextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\extensions\\articlemappingextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\auteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\auteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\iauteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\iauteurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\extensions\\auteurmappingextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\extensions\\auteurmappingextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\data\\dbfake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\data\\dbfake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|c:\\users\\administrateur\\desktop\\09-asp.net web api\\03-avec ef core\\articles.api\\articles.api\\repositories\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49870B1A-2723-BD20-94CC-8C38707DF831}|Articles.Api\\Articles.Api_AvecBDD.csproj|solutionrelative:articles.api\\repositories\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -118,331 +74,149 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20260203160145_V1_AjoutTableArticle.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs",
-              "RelativeToolTip": "Articles.Api\\Migrations\\20260203160145_V1_AjoutTableArticle.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T16:01:45.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Article.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Article.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Models\\Article.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Article.cs",
-              "RelativeToolTip": "Articles.Api\\Models\\Article.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T15:54:57.14Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ApplicationDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeToolTip": "Articles.Api\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T15:49:56.858Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20260203153651_V1_TablesAuteursUtilisateurs.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs",
-              "RelativeToolTip": "Articles.Api\\Migrations\\20260203153651_V1_TablesAuteursUtilisateurs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T15:36:52.105Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\WeatherForecast.cs",
-              "RelativeToolTip": "Articles.Api\\WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T15:19:18.312Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Articles.Api\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T15:11:27.246Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Auteur.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Auteur.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Models\\Auteur.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Auteur.cs",
-              "RelativeToolTip": "Articles.Api\\Models\\Auteur.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T14:56:56.669Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PasswordService.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\PasswordService.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Services\\PasswordService.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\PasswordService.cs",
-              "RelativeToolTip": "Articles.Api\\Services\\PasswordService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T13:08:32.584Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AuteurService.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuteurService.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Services\\AuteurService.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuteurService.cs",
-              "RelativeToolTip": "Articles.Api\\Services\\AuteurService.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAIwAYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:43:06.759Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AuteurRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\AuteurRepository.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\AuteurRepository.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\AuteurRepository.cs",
-              "RelativeToolTip": "Articles.Api\\Repositories\\AuteurRepository.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:31:15.179Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IAuteurRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IAuteurRepository.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\IAuteurRepository.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IAuteurRepository.cs",
-              "RelativeToolTip": "Articles.Api\\Repositories\\IAuteurRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:31:11.254Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "IArticleService.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IArticleService.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Services\\IArticleService.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IArticleService.cs",
-              "RelativeToolTip": "Articles.Api\\Services\\IArticleService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:30:18.538Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
               "Title": "IAuteurService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IAuteurService.cs",
               "RelativeDocumentMoniker": "Articles.Api\\Services\\IAuteurService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IAuteurService.cs",
               "RelativeToolTip": "Articles.Api\\Services\\IAuteurService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:30:04.051Z",
+              "WhenOpened": "2026-02-04T09:33:32.57Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Articles.Api\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Articles.Api\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-03T11:09:49.594Z",
+              "DocumentIndex": 0,
+              "Title": "AuteurService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuteurService.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Services\\AuteurService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuteurService.cs",
+              "RelativeToolTip": "Articles.Api\\Services\\AuteurService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:33:27.151Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "CrashTestcontroller.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\CrashTestcontroller.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Controllers\\CrashTestcontroller.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\CrashTestcontroller.cs",
-              "RelativeToolTip": "Articles.Api\\Controllers\\CrashTestcontroller.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAowC4AAAAKAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\ArticleService.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Services\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\ArticleService.cs",
+              "RelativeToolTip": "Articles.Api\\Services\\ArticleService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCwAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T09:38:07.967Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AuteurController.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\AuteurController.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Controllers\\AuteurController.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\AuteurController.cs",
-              "RelativeToolTip": "Articles.Api\\Controllers\\AuteurController.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAuwDgAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T09:36:35.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "ArticleController.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\ArticleController.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Controllers\\ArticleController.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\ArticleController.cs",
-              "RelativeToolTip": "Articles.Api\\Controllers\\ArticleController.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAcwFIAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T09:04:10.289Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Program.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Program.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Program.cs",
-              "RelativeToolTip": "Articles.Api\\Program.cs",
-              "ViewState": "AgIAAJEAAAAAAAAAAAAAAJsAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T08:19:23.2Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Articles.Api\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAQwC0AAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T08:10:50.332Z",
+              "WhenOpened": "2026-02-04T09:33:15.291Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Articles.Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:31:01.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IArticleService.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Services\\IArticleService.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IArticleService.cs",
+              "RelativeToolTip": "Articles.Api\\Services\\IArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:29:32.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Articles.Api\\Services\\AuthService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\AuthService.cs",
               "RelativeToolTip": "Articles.Api\\Services\\AuthService.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBwAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:28:59.936Z",
+              "WhenOpened": "2026-02-04T09:23:29.892Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 12,
               "Title": "IAuthService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IAuthService.cs",
               "RelativeDocumentMoniker": "Articles.Api\\Services\\IAuthService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Services\\IAuthService.cs",
               "RelativeToolTip": "Articles.Api\\Services\\IAuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:27:51.188Z",
+              "WhenOpened": "2026-02-04T09:22:48.677Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "GlobalExceptionHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "RelativeToolTip": "Articles.Api\\Middlewares\\GlobalExceptionHandler.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAwwEgAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Auteur.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Auteur.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Models\\Auteur.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Auteur.cs",
+              "RelativeToolTip": "Articles.Api\\Models\\Auteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:25:24.946Z",
+              "WhenOpened": "2026-02-04T09:16:46.667Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "LoginResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Dtos\\LoginResponseDto.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Dtos\\LoginResponseDto.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Dtos\\LoginResponseDto.cs",
-              "RelativeToolTip": "Articles.Api\\Dtos\\LoginResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "AuteurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\AuteurRepository.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\AuteurRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\AuteurRepository.cs",
+              "RelativeToolTip": "Articles.Api\\Repositories\\AuteurRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:22:59.955Z",
+              "WhenOpened": "2026-02-04T08:57:54.583Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Dtos\\LoginDto.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Dtos\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Dtos\\LoginDto.cs",
-              "RelativeToolTip": "Articles.Api\\Dtos\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "IAuteurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IAuteurRepository.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\IAuteurRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IAuteurRepository.cs",
+              "RelativeToolTip": "Articles.Api\\Repositories\\IAuteurRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:18:49.093Z",
+              "WhenOpened": "2026-02-04T08:57:52.704Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "DbFake.cs",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\DbFake.cs",
-              "RelativeDocumentMoniker": "Articles.Api\\Data\\DbFake.cs",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Data\\DbFake.cs",
-              "RelativeToolTip": "Articles.Api\\Data\\DbFake.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAAmAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Models\\Article.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Article.cs",
+              "RelativeToolTip": "Articles.Api\\Models\\Article.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:14:30.533Z",
+              "WhenOpened": "2026-02-04T08:39:13.209Z",
               "EditorCaption": ""
             },
             {
@@ -453,22 +227,61 @@
               "RelativeDocumentMoniker": "Articles.Api\\Models\\Utilisateur.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Models\\Utilisateur.cs",
               "RelativeToolTip": "Articles.Api\\Models\\Utilisateur.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T15:11:13.284Z",
+              "WhenOpened": "2026-02-04T08:39:09.566Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\appsettings.json",
-              "RelativeDocumentMoniker": "Articles.Api\\appsettings.json",
-              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\appsettings.json",
-              "RelativeToolTip": "Articles.Api\\appsettings.json",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-02T15:05:41.821Z",
+              "DocumentIndex": 2,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\ArticleRepository.cs",
+              "RelativeToolTip": "Articles.Api\\Repositories\\ArticleRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwBYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:27:32.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArticleMappingExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Extensions\\ArticleMappingExtension.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Extensions\\ArticleMappingExtension.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Extensions\\ArticleMappingExtension.cs",
+              "RelativeToolTip": "Articles.Api\\Extensions\\ArticleMappingExtension.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:26:58.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuteurMappingExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Extensions\\AuteurMappingExtension.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Extensions\\AuteurMappingExtension.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Extensions\\AuteurMappingExtension.cs",
+              "RelativeToolTip": "Articles.Api\\Extensions\\AuteurMappingExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:26:57.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "Articles.Api\\Repositories\\IArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\09-ASP.NET WEB API\\03-Avec EF Core\\Articles.Api\\Articles.Api\\Repositories\\IArticleRepository.cs",
+              "RelativeToolTip": "Articles.Api\\Repositories\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:26:45.263Z",
               "EditorCaption": ""
             }
           ]

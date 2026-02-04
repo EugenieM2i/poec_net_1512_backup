@@ -1,5 +1,7 @@
 ﻿using Articles.Api.Data;
 using Articles.Api.Dtos;
+using Articles.Api_AvecBDD.Data;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
@@ -13,14 +15,18 @@ namespace Articles.Api.Services
         // Injecté automatiquement pas ASP.NEt via le constructeur
         private readonly IConfiguration _config;
 
-        public AuthService(IConfiguration config)
+        // petite entorse à la bonne pratique on injecte le dbcontext dans le service
+        // pour ne pas créer le Repo par manque de temps
+        private readonly ApplicationDbContext _context;
+        public AuthService(IConfiguration config, ApplicationDbContext context)
         {
            _config = config;
+            _context = context;
         }
 
-        public LoginResponseDto Authenticate(LoginDto dto)
+        public async Task<LoginResponseDto> AuthenticateAsync(LoginDto dto)
         {
-            var user = DbFake.Utilisateurs.FirstOrDefault(u=>u.Email == dto.Email);
+            var user = await _context.Utilisateurs.FirstOrDefaultAsync(u=>u.Email == dto.Email);
 
             if(user == null || !PasswordService.VerifyPassword(dto.Password, user.MotDePasse))
             {

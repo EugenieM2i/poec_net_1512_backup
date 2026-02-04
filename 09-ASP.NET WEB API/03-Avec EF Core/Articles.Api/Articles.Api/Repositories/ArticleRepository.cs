@@ -1,58 +1,67 @@
 ﻿using Articles.Api.Data;
 using Articles.Api.Models;
+using Articles.Api_AvecBDD.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace Articles.Api.Repositories
 {
     public class ArticleRepository : IArticleRepository
     {
-        public void Add(Article article)
-        {
-            article.Id = DbFake.Articles.Any() ? DbFake.Articles.Max(a => a.Id) + 1 : 1;
+        private readonly ApplicationDbContext _context;
 
-            DbFake.Articles.Add(article);
+        public ArticleRepository(ApplicationDbContext context)
+        {
+            _context = context;
         }
 
-        public void Delete(int id)
+        public async Task AddAsync(Article article)
         {
-            // on réutilise notre methode getbyid pour trouver l'article
-            var article = GetById(id);
+            _context.Add(article); // Comme une liste d'attente, l'article est marqué comme "à ajouter"
 
-            // Si il existe
-            if (article != null) {
-                //Alors on le supprime
-                DbFake.Articles.Remove(article);
-            }
+            await _context.SaveChangesAsync(); // sauvegarde en bdd
 
+            await _context.Entry(article).Reference(a => a.Auteur).LoadAsync();//Charger l'auteur pour le retour, Après l'ajout article.Ateur est vide on n'a passé que l'idAuteur, LoadAsync va chercher l'auteur en bdd de manière asynchrone, comme ça le dto de retour aura le nom de l'auteur
         }
 
-        //Recupère tous les articles depuis notre fausse base de données DBFAKe
-        public List<Article> GetAll()
+        public async Task DeleteAsync(int id)
         {
-            return DbFake.Articles.ToList();
-        }
+            var article = await _context.Articles.FindAsync(id);
 
-        public List<Article> GetByAuteurId(int auteurId)
-        {
-            return DbFake.Articles.Where(a => a.AuteurId == auteurId).ToList();
-        }
-
-        public Article? GetById(int id)
-        {
-            return DbFake.Articles.FirstOrDefault(a => a.Id == id);
-        }
-
-        public void Update(Article article)
-        {
-            //on cherche  à quel in dex se positionne l'article à modifier
-            // FindIndex : Renvoie -1 si l'article n'est pas trouvé
-            var index = DbFake.Articles.FindIndex(a=>a.Id == article.Id);
-
-            //Si on a trouvé l'article
-            if (index != -1)
+            if(article != null)
             {
-                //l'article à cette position est écrasé par la nouvelle version
-                DbFake.Articles[index] = article;
+                _context.Articles.Remove(article); // Marqué comme "à supprimer" en liste d'attente
+
+                //Envoie la commande DELETE à mysql
+                await _context.SaveChangesAsync();
             }
+            // Si article est null on ne fait rien (pas d'erreur)
+
+        }
+
+        // Recupérer liste d'articles de la bdd
+        // "async" => cette methode contient des opérations asynchrones
+        // "await" => Attends le resultat sans bloquer le reste des taches , des threads
+        public async Task<List<Article>> GetAllAsync()
+        {
+            return await _context.Articles
+                .Include(a => a.Auteur) // Charge l'auteur de chaque article
+                .ToListAsync(); // Execute la requete de manière asynchrone
+        }
+
+        public async Task<List<Article>> GetByAuteurIdAsync(int auteurId)
+        {
+            return await _context.Articles.Include(a => a.Auteur).Where(a => a.AuteurId == auteurId).ToListAsync();
+        }
+
+        public async Task<Article?> GetByIdAsync(int id)
+        {
+            return await _context.Articles.Include(a => a.Auteur).FirstOrDefaultAsync(a=>a.Id == id);
+        }
+
+        public async Task UpdateAsync(Article article)
+        {
+            _context.Articles.Update(article);// Comme une liste d'attente, l'article est marqué comme "à modifier"
+            await _context.SaveChangesAsync();// envoie la commande Update à mysql
         }
     }
 }

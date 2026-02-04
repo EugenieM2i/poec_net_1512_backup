@@ -1,37 +1,59 @@
 ﻿using Articles.Api.Data;
 using Articles.Api.Models;
+using Articles.Api_AvecBDD.Data;
+using Microsoft.EntityFrameworkCore;
+using System.Runtime.CompilerServices;
 
 namespace Articles.Api.Repositories
 {
     public class AuteurRepository : IAuteurRepository
     {
-        public void Add(Auteur auteur)
+        private readonly ApplicationDbContext _context;
+
+        public AuteurRepository(ApplicationDbContext context)
         {
-            auteur.Id = DbFake.Auteurs.Any() ? DbFake.Auteurs.Max(a => a.Id) + 1 : 1;
-            DbFake.Auteurs.Add(auteur);
+            _context = context;
         }
 
-        public void Delete(int id)
+        public async Task AddAsync(Auteur auteur)
         {
-            var auteur = GetById(id);
-            if(auteur != null ) DbFake.Auteurs.Remove(auteur);
+            _context.Add(auteur);
+            await _context.SaveChangesAsync();
         }
 
-        public List<Auteur> GetAll()
+        public async Task DeleteAsync(int id)
         {
-            return DbFake.Auteurs.ToList();
+            var auteur = await _context.Auteurs.FindAsync(id);
+
+            if (auteur != null)
+            {
+                _context.Auteurs.Remove(auteur);
+                await _context.SaveChangesAsync();
+            }
         }
 
-        public Auteur? GetById(int id)
+        public async Task<bool> ExistsAsync(int id)
         {
-            return DbFake.Auteurs.FirstOrDefault(a=>a.Id == id);
+            // AnyAsync => Verifie si au moins un élément correspond
+            // Plus rapide que getbyid car il ne charge pas l'objet entier
+            return await _context.Auteurs.AnyAsync(a=> a.Id == id);
         }
 
-        public void Update(Auteur auteur)
+        public async Task<List<Auteur>> GetAllAsync()
         {
-            var index = DbFake.Auteurs.FindIndex(a => a.Id == auteur.Id);
+            return await _context.Auteurs.ToListAsync();
+            //return await _context.Auteurs.Include(a => a.Articles).ToListAsync();
+        }
 
-            if (index != -1) DbFake.Auteurs[index] = auteur;  
+        public async Task<Auteur?> GetByIdAsync(int id)
+        {
+            return await _context.Auteurs.FirstOrDefaultAsync(a=>a.Id == id);
+        }
+
+        public async Task UpdateAsync(Auteur auteur)
+        {
+            _context.Auteurs.Update(auteur);
+            await _context.SaveChangesAsync();
         }
     }
 }

@@ -12,35 +12,45 @@ namespace Articles.Api.Services
         {
             _repository = repository;
         }
-        public AuteurDto Add(AuteurCreateDto dto)
+        public async Task<AuteurDto> AddAsync(AuteurCreateDto dto)
         {
             var auteur = dto.ToAuteur();
 
-            _repository.Add(auteur);
-
+            await _repository.AddAsync(auteur);
             return auteur.ToAuteurDto();
         }
 
-        public bool Delete(int id)
+        public async Task<bool> DeleteAsync(int id)
         {
-            throw new NotImplementedException();
+            var auteur = await _repository.GetByIdAsync(id);
+            if (auteur == null) return false;
+
+            await _repository.DeleteAsync(id);
+            return true;
         }
 
-        public List<AuteurDto> GetAll()
+        public async Task<List<AuteurDto>> GetAllAsync()
         {
-            return _repository.GetAll().Select(a=> a.ToAuteurDto()).ToList();
+            var auteurs = await _repository.GetAllAsync();
+            return auteurs.Select(a => a.ToAuteurDto()).ToList();
         }
 
-        public AuteurDto? GetById(int id)
+        public async Task<AuteurDto?> GetByIdAsync(int id)
         {
-            var auteur = _repository.GetById(id);
-
+            var auteur = await _repository.GetByIdAsync(id);
             return auteur?.ToAuteurDto();
         }
 
-        public bool Update(int id, AuteurCreateDto dto)
+        public async Task<AuteurDto?> UpdateAsync(int id, AuteurCreateDto dto)
         {
-            throw new NotImplementedException();
+            var auteur = await _repository.GetByIdAsync(id);
+            if (auteur == null) return null;
+
+            auteur.Nom = dto.Nom;
+            auteur.Prenom = dto.Prenom;
+
+            await _repository.UpdateAsync(auteur);
+            return auteur.ToAuteurDto();
         }
     }
 }

@@ -4,12 +4,12 @@ namespace Articles.Api.Repositories
 {
     public interface IArticleRepository
     {
-        List<Article> GetAll();
-        Article? GetById(int id);
-        List<Article> GetByAuteurId(int auteurId);
+        Task<List<Article>> GetAllAsync();
+        Task<Article?> GetByIdAsync(int id);
+        Task<List<Article>> GetByAuteurIdAsync(int auteurId);
 
-        void Add(Article article);
-        void Update(Article article);
-        void Delete(int id);
+        Task AddAsync(Article article);
+        Task UpdateAsync(Article article);
+        Task DeleteAsync(int id);
     }
 }

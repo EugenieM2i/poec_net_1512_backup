@@ -8,70 +8,73 @@ namespace Articles.Api.Services
     public class ArticleService : IArticleService
     {
         private readonly IArticleRepository _repository;
-        public ArticleService(IArticleRepository repository) 
+        private readonly IAuteurRepository _auteurRepository;
+        public ArticleService(IArticleRepository repository, IAuteurRepository auteurRepository) 
         {
             _repository = repository;
+            _auteurRepository = auteurRepository;
         }
-        public ArticleDto Add(ArticleCreateDto dto)
+        public async Task<ArticleDto> AddAsync(ArticleCreateDto dto)
         {
-            var article = dto.ToArticle();
+            //Verifie si l'auteur existe avant de créer l'article
+            if(!await _auteurRepository.ExistsAsync(dto.AuteurId))
+            {
+                throw new NotFoundException($"Auteur avec l'id {dto.AuteurId} non trouvé !");
+            }
 
-            _repository.Add(article);
+            var article = dto.ToArticle();
+            await _repository.AddAsync(article);
 
             return article.ToArticleDto();
         }
 
-        public bool Delete(int id)
+        public async Task<bool> DeleteAsync(int id)
         {
-            var article = _repository.GetById(id);
+            var article = await _repository.GetByIdAsync(id);
 
             if (article == null)
             {
                 throw new NotFoundException($"Impossible de supprimer : L'article {id} est introuvable.");
             }
 
-            _repository.Delete(id);
+            await _repository.DeleteAsync(id);
 
             return true;
         }
 
-        public List<ArticleDto> GetAll()
+        public async Task<List<ArticleDto>> GetAllAsync()
         {
-            return _repository.GetAll().Select(a=>a.ToArticleDto()).ToList();
+            var articles = await _repository.GetAllAsync();
+            return articles.Select(a=>a.ToArticleDto()).ToList();
         }
 
         // Recupère les articles d'un auteur puis les transforme en liste de Dtos
-        public List<ArticleDto> GetByAuteurId(int auteurId)
+        public async Task<List<ArticleDto>> GetByAuteurIdAsync(int auteurId)
         {
-            return _repository.GetByAuteurId(auteurId).Select(a => a.ToArticleDto()).ToList();
+            var articles = await _repository.GetByAuteurIdAsync(auteurId);
+            return articles.Select(a => a.ToArticleDto()).ToList();
         }
 
         // récupère un article par son Id et le trnsforme en DTO
-        public ArticleDto? GetById(int id)
+        public async Task<ArticleDto?> GetByIdAsync(int id)
         {
-            var article = _repository.GetById(id);
-
-            if (article == null)
-            {
-                throw new NotFoundException($"L'article avec l'id {id} n'existe pas");
-            }
-
-            return article.ToArticleDto();
+            var article = await _repository.GetByIdAsync(id);
+            return article?.ToArticleDto();
         }
 
-        public bool Update(int id, ArticleUpdateDto dto)
+        public async Task<bool> UpdateAsync(int id, ArticleUpdateDto dto)
         {
-            var article = _repository.GetById(id);
+            var article = await _repository.GetByIdAsync(id);
 
             if(article == null)
             {
-                throw new NotFoundException($"Impossible de mofifier ! L'article {id} n'existe pas");
+                throw new NotFoundException($"Impossible de modifier ! L'article {id} n'existe pas");
             }
 
             article.Titre = dto.Titre;
             article.Contenu = dto.Contenu;
 
-            _repository.Update(article);
+            await _repository.UpdateAsync(article);
 
             return true;
         }

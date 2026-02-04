@@ -4,13 +4,13 @@ namespace Articles.Api.Services
 {
     public interface IArticleService
     {
-        List<ArticleDto> GetAll();
-        ArticleDto? GetById(int id);
-        List<ArticleDto> GetByAuteurId(int auteurId);
+        Task<List<ArticleDto>> GetAllAsync();
+        Task<ArticleDto?> GetByIdAsync(int id);
+        Task<List<ArticleDto>> GetByAuteurIdAsync(int auteurId);
 
-        ArticleDto Add(ArticleCreateDto dto);
-        bool Update(int id, ArticleUpdateDto dto);
-        bool Delete(int id);
+        Task<ArticleDto> AddAsync(ArticleCreateDto dto);
+        Task<bool> UpdateAsync(int id, ArticleUpdateDto dto);
+        Task<bool> DeleteAsync(int id);
 
     }
 }

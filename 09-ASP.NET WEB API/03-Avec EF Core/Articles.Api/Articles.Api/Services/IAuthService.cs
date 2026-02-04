@@ -4,6 +4,6 @@ namespace Articles.Api.Services
 {
     public interface IAuthService
     {
-        LoginResponseDto Authenticate(LoginDto dto);
+        Task<LoginResponseDto> AuthenticateAsync(LoginDto dto);
     }
 }
