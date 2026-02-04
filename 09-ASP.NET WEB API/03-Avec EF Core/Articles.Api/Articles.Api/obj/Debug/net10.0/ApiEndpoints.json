@@ -1,7 +1,7 @@
 [
   {
     "ContainingType": "Program\u002B\u003C\u003Ec",
-    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_4",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_5",
     "RelativePath": "",
     "HttpMethod": "GET",
     "IsController": false,
@@ -17,7 +17,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.ArticleController",
-    "Method": "GetAll",
+    "Method": "GetAllAsync",
     "RelativePath": "api/Article",
     "HttpMethod": "GET",
     "IsController": true,
@@ -43,7 +43,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.ArticleController",
-    "Method": "Create",
+    "Method": "CreateAsync",
     "RelativePath": "api/Article",
     "HttpMethod": "POST",
     "IsController": true,
@@ -69,7 +69,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.ArticleController",
-    "Method": "Update",
+    "Method": "UpdateAsync",
     "RelativePath": "api/Article/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -90,7 +90,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.ArticleController",
-    "Method": "Delete",
+    "Method": "DeleteAsync",
     "RelativePath": "api/Article/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -106,7 +106,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.ArticleController",
-    "Method": "GetById",
+    "Method": "GetByIdAsync",
     "RelativePath": "api/Article/article/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -132,7 +132,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuteurController",
-    "Method": "GetAll",
+    "Method": "GetAllAsync",
     "RelativePath": "api/Auteur",
     "HttpMethod": "GET",
     "IsController": true,
@@ -152,7 +152,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuteurController",
-    "Method": "Create",
+    "Method": "CreateAsync",
     "RelativePath": "api/Auteur",
     "HttpMethod": "POST",
     "IsController": true,
@@ -178,7 +178,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuteurController",
-    "Method": "GetById",
+    "Method": "GetByIdAsync",
     "RelativePath": "api/Auteur/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -204,7 +204,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuteurController",
-    "Method": "Update",
+    "Method": "UpdateAsync",
     "RelativePath": "api/Auteur/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -225,7 +225,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuteurController",
-    "Method": "Delete",
+    "Method": "DeleteAsync",
     "RelativePath": "api/Auteur/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -241,7 +241,7 @@
   },
   {
     "ContainingType": "Articles.Api.Controllers.AuthController",
-    "Method": "Login",
+    "Method": "LoginAsync",
     "RelativePath": "api/Auth/login",
     "HttpMethod": "POST",
     "IsController": true,

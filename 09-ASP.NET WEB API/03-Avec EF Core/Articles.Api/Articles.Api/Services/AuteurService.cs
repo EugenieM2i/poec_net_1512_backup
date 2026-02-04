@@ -1,4 +1,5 @@
 ﻿using Articles.Api.Dtos;
+using Articles.Api.Exceptions;
 using Articles.Api.Extensions;
 using Articles.Api.Repositories;
 
@@ -23,7 +24,10 @@ namespace Articles.Api.Services
         public async Task<bool> DeleteAsync(int id)
         {
             var auteur = await _repository.GetByIdAsync(id);
-            if (auteur == null) return false;
+            if (auteur == null)
+            {
+                throw new NotFoundException($"Impossible de supprimer : L'auteur {id} est introuvable.");
+            }
 
             await _repository.DeleteAsync(id);
             return true;
@@ -44,7 +48,11 @@ namespace Articles.Api.Services
         public async Task<AuteurDto?> UpdateAsync(int id, AuteurCreateDto dto)
         {
             var auteur = await _repository.GetByIdAsync(id);
-            if (auteur == null) return null;
+            if (auteur == null)
+            {
+                throw new NotFoundException($"Impossible de modifier ! L'auteur {id} n'existe pas"); ;
+            }
+                
 
             auteur.Nom = dto.Nom;
             auteur.Prenom = dto.Prenom;

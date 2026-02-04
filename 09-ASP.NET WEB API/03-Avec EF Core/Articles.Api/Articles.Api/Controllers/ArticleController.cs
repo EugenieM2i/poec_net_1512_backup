@@ -20,7 +20,7 @@ namespace Articles.Api.Controllers
         // Meme sans token meme sans compte
         // Pas besoin de l'attribut [Authorize]
         [HttpGet]
-        public ActionResult<List<ArticleDto>> GetAll([FromQuery] int? auteurId)
+        public async Task<ActionResult<List<ArticleDto>>> GetAllAsync([FromQuery] int? auteurId)
         {
             //On verifie si un parametre auteurId a été passé dans l'url
             // /api/article?auteurId=2
@@ -28,20 +28,20 @@ namespace Articles.Api.Controllers
             {
                 // Si oui on demande au service de filtrer
                 // Resultat : HTTP 200 OK + liste filtrée en json
-                return Ok(_service.GetByAuteurId(auteurId.Value));
+                return Ok(await _service.GetByAuteurIdAsync(auteurId.Value));
             }
 
             // Si pas de auteur ID
             // Retourne tous les articles en base
             // Resultat : HTTP 200 OK + liste complete des articles en JSON.
-            return Ok(_service.GetAll());
+            return Ok(await _service.GetAllAsync());
 
         }
 
         [HttpGet("article/{id}")]
-        public ActionResult<ArticleDto> GetById([FromRoute] int id)
+        public async Task<ActionResult<ArticleDto>> GetByIdAsync([FromRoute] int id)
         {
-            var article = _service.GetById(id);
+            var article = await _service.GetByIdAsync(id);
             return Ok(article);
         }
 
@@ -50,26 +50,26 @@ namespace Articles.Api.Controllers
         //Sans token => 401 Unauthorized
         [Authorize] 
         [HttpPost]
-        public ActionResult<ArticleDto> Create([FromBody] ArticleCreateDto dto)
+        public async Task<ActionResult<ArticleDto>> CreateAsync([FromBody] ArticleCreateDto dto)
         {
             //L'attribut ApiController en haut de la classe fait cette vérification
             // Donc ce n'est plus obligatoire sauf en cas de test unitaire
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
-            var articleCree = _service.Add(dto);
+            var articleCree = await _service.AddAsync(dto);
 
-            return CreatedAtAction(nameof(GetById), new { Id = articleCree.Id }, articleCree);
+            return CreatedAtAction(nameof(GetByIdAsync), new { Id = articleCree.Id }, articleCree);
         }
 
         [Authorize]
         [HttpPut("{id}")]
-        public IActionResult Update([FromRoute] int id, [FromBody] ArticleUpdateDto dto)
+        public async Task<IActionResult> UpdateAsync([FromRoute] int id, [FromBody] ArticleUpdateDto dto)
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
             //On demande au service de faire la mise à jour
             //Il renvoie true si ca a marché et false si l'article à modifier n'existe pas
-            _service.Update(id, dto);
+            var article = await _service.UpdateAsync(id, dto);
             
             // Si ça a marché, on repond HTTP 204 (no content)
             // "C'est bon c'est fait rien de plus à dire"
@@ -82,11 +82,10 @@ namespace Articles.Api.Controllers
         // Un user qui n'a pas de token => 401 Unauthorized
         [Authorize(Roles ="Admin")] // Admin uniquement
         [HttpDelete("{id}")]
-        public IActionResult Delete([FromRoute] int id)
+        public async Task<IActionResult> DeleteAsync([FromRoute] int id)
         {
-            _service.Delete(id);
-                return NoContent();//Succès 204
-
+            await _service.DeleteAsync(id);
+            return NoContent();//Succès 204
         }
     }
 }

@@ -26,7 +26,7 @@ namespace Articles.Api.Controllers
         /// <param name="dto"></param>
         /// <returns></returns>
         [HttpPost("login")]
-        public ActionResult<LoginResponseDto> Login([FromBody] LoginDto dto) 
+        public async Task<ActionResult<LoginResponseDto>> LoginAsync([FromBody] LoginDto dto) 
         {
             //Validation ddu model qui n'est plus obligatoire car APIController
             if(!ModelState.IsValid) return BadRequest(ModelState);
@@ -34,7 +34,7 @@ namespace Articles.Api.Controllers
             //Appel au service d'authentification
             //Si succès => retourne le responsedto avec le token
             //Si echec => lance UnauthorizedAccessException => Middleware => 401
-            var reponse = _authService.Authenticate(dto);
+            var reponse = await _authService.AuthenticateAsync(dto);
 
             return Ok(reponse);
         }
@@ -44,7 +44,7 @@ namespace Articles.Api.Controllers
         //Le token est automatiquement décodé par le middleware d'authentification
         [Authorize] //Il faut etre connecté pour accéder à cette route
         [HttpGet("moi")]
-        public ActionResult<object> GetCurrentUser()
+        public async Task<ActionResult<object>> GetCurrentUser()
         {
             // User : C'est une proprié héritée de controllerBase
             // Elle contient les claims extraits du jwt par le middlware

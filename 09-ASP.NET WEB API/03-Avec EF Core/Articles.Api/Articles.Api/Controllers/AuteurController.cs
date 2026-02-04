@@ -18,15 +18,15 @@ namespace Articles.Api.Controllers
         }
 
         [HttpGet]
-        public ActionResult<List<AuteurDto>> GetAll()
+        public async Task<ActionResult<List<AuteurDto>>> GetAllAsync()
         {
-            return Ok(_service.GetAll());
+            return Ok(await _service.GetAllAsync());
         }
 
         [HttpGet("{id}")]
-        public ActionResult<AuteurDto> GetById([FromRoute] int id)
+        public async Task<ActionResult<AuteurDto>> GetByIdAsync([FromRoute] int id)
         {
-            var auteur = _service.GetById(id);
+            var auteur = await _service.GetByIdAsync(id);
 
             if (auteur == null) return NotFound();
 
@@ -34,30 +34,30 @@ namespace Articles.Api.Controllers
         }
 
         [HttpPost]
-        public ActionResult<AuteurDto> Create([FromBody] AuteurCreateDto dto)
+        public async Task<ActionResult<AuteurDto>> CreateAsync([FromBody] AuteurCreateDto dto)
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
-            var auteurCree = _service.Add(dto);
+            var auteurCree = await _service.AddAsync(dto);
 
-            return CreatedAtAction(nameof(GetById), new { id = auteurCree.Id }, auteurCree);
+            return CreatedAtAction(nameof(GetByIdAsync), new { id = auteurCree.Id }, auteurCree);
         }
 
         [Authorize]
         [HttpPut("{id}")]
-        public IActionResult Update([FromRoute] int id, [FromBody] AuteurCreateDto dto)
+        public async Task<IActionResult> UpdateAsync([FromRoute] int id, [FromBody] AuteurCreateDto dto)
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
-            _service.Update(id, dto);
+            await _service.UpdateAsync(id, dto);
             return NoContent();
         }
 
         [Authorize(Roles = "Admin")]
         [HttpDelete("{id}")]
-        public IActionResult Delete([FromRoute] int id)
+        public async Task<IActionResult> DeleteAsync([FromRoute] int id)
         {
-            _service.Delete(id);
+            await _service.DeleteAsync(id);
             return NoContent();
         }
 
