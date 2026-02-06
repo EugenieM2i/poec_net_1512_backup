@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "TodoListBlazor",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-L3CD1qovQExg6Zp4ygldtaX7EG5pf4Bltifww44DvFk=",
+    "hash": "sha256-ywSMYBxygYf8hB/zQ5qln3IYZBChAM5NjYlCe3L/zvI=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.87vtjjdetb.js"
@@ -58,6 +58,12 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       }
     ],
     "assembly": [
+      {
+        "virtualPath": "Blazored.LocalStorage.wasm",
+        "name": "Blazored.LocalStorage.ux02l71ii3.wasm",
+        "integrity": "sha256-QrIDftiTupcZwi4MrWifwVNJMM8Uh5LDGQMfR245BH4=",
+        "cache": "force-cache"
+      },
       {
         "virtualPath": "Microsoft.AspNetCore.Authorization.wasm",
         "name": "Microsoft.AspNetCore.Authorization.1l4onz0xjo.wasm",
@@ -1242,16 +1248,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "TodoListBlazor.wasm",
-        "name": "TodoListBlazor.z46irf45y7.wasm",
-        "integrity": "sha256-bflNosCOME61l7XQ12QfeNsQK5Rm9gNQUry5lo/HCUk=",
+        "name": "TodoListBlazor.35ifrs93q8.wasm",
+        "integrity": "sha256-l0T1xe0JD0EkS22zeLwdumihXVA6tR6oBy3dIjrNWow=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "TodoListBlazor.pdb",
-        "name": "TodoListBlazor.ytm3znkd00.pdb",
-        "integrity": "sha256-VtUeHh4TUXovfSbv/nmA0sW4TIXzmPgErLIrb6FNMxw=",
+        "name": "TodoListBlazor.e0zi8xzveu.pdb",
+        "integrity": "sha256-vp0YzB2bsXBzMQ9qHbwgKF9xsqxWkR3PmYAn9O+E4KI=",
         "cache": "force-cache"
       }
     ],

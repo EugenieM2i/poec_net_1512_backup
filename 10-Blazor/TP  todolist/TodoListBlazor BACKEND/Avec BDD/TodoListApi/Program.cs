@@ -126,13 +126,13 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("BlazorPolicy", policy =>
     {
-        policy
-            .WithOrigins("https://localhost:5001", "http://localhost:5000") // URL de ton Blazor
-            .AllowAnyHeader()
-            .AllowAnyMethod()
-            .AllowCredentials();
+    //    policy
+    //        .WithOrigins("http://localhost:5124/") // URL de ton Blazor
+    //        .AllowAnyHeader()
+    //        .AllowAnyMethod()
+    //        .AllowCredentials();
 
-        //policy.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod();
+        policy.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod();
     });
 });
 var app = builder.Build();
