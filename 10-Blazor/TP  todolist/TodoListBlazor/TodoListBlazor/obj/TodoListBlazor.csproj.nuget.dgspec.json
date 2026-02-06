@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\01-Introduction\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj": {}
+    "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\01-Introduction\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj": {
+    "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\01-Introduction\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj",
+        "projectUniqueName": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj",
         "projectName": "TodoListBlazor",
-        "projectPath": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\01-Introduction\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj",
+        "projectPath": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor\\TodoListBlazor\\TodoListBlazor.csproj",
         "packagesPath": "C:\\Users\\Administrateur\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\01-Introduction\\TodoListBlazor\\TodoListBlazor\\obj\\",
+        "outputPath": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor\\TodoListBlazor\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

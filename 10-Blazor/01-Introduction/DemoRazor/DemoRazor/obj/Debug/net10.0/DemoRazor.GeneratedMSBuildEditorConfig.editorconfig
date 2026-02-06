@@ -48,12 +48,20 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Administrateur/Desktop/10-Blazor/01-Introduction/DemoRazor/DemoRazor/Pages/Syntaxe/Binding.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3ludGF4ZVxCaW5kaW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Administrateur/Desktop/10-Blazor/01-Introduction/DemoRazor/DemoRazor/Pages/Syntaxe/Boucles.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3ludGF4ZVxCb3VjbGVzLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Administrateur/Desktop/10-Blazor/01-Introduction/DemoRazor/DemoRazor/Pages/Syntaxe/Conditions.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3ludGF4ZVxDb25kaXRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrateur/Desktop/10-Blazor/01-Introduction/DemoRazor/DemoRazor/Pages/Syntaxe/Evenements.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3ludGF4ZVxFdmVuZW1lbnRzLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Administrateur/Desktop/10-Blazor/01-Introduction/DemoRazor/DemoRazor/Pages/Syntaxe/SyntaxeLayout.razor]

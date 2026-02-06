@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "DemoRazor",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-OFYBp4ruMCvC5FD8V8Ypx2WIt9oPLhaSoQV0RMB2Ai0=",
+    "hash": "sha256-asaPMtaj4LzwRN8s3lyLUt52KyZn5qkx2CEZSkGH63k=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.87vtjjdetb.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "DemoRazor.wasm",
-        "name": "DemoRazor.1pgbam3tw8.wasm",
-        "integrity": "sha256-uwQTiGACuhjq40r0tHfZQv1nc7RFemePVw0sah3wNuo=",
+        "name": "DemoRazor.0mz0lgwhbz.wasm",
+        "integrity": "sha256-uJbPSC3Ysuyct8ILukV42Jv0knnBjD/Podd9TmRvs2Q=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "DemoRazor.pdb",
-        "name": "DemoRazor.zwqwe970qt.pdb",
-        "integrity": "sha256-Q1KFtPCl9KhS2PWqO835vv89wldET71zu16BhBdYzJ8=",
+        "name": "DemoRazor.5yu1ubu40k.pdb",
+        "integrity": "sha256-7Ryk5gy7sKMOYrrVC5Fa5jQLVry4uInLSHN5XYPPoRw=",
         "cache": "force-cache"
       }
     ],
