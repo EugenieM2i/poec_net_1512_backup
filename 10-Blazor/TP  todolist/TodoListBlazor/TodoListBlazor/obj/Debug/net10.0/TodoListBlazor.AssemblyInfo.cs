@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoListBlazor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b71c704d93b6f7298c29186b8f665091aba52e41")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoListBlazor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoListBlazor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
