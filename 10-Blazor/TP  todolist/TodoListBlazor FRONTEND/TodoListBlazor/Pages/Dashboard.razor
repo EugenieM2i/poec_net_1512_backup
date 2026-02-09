@@ -1,4 +1,5 @@
 ﻿@page "/dashboard"
+@using TodoListBlazor.Components
 @using TodoListBlazor.Dtos
 @using TodoListBlazor.Services
 @inject ITodoService TodoService
@@ -88,7 +89,21 @@ else
             }
             else
             {
-                <ul class="list-group list-group-flush">
+                <div class="row">
+                    @foreach(var todo in todos)
+                    {
+                        <div class="col-md-6 col-lg-4 mb-3">
+                             <TodoCard
+                                 Todo="todo"
+                                 OnToggle= "HandleToggle"
+                                 OnEdit= "HandleEdit"
+                                 OnDelete= "HandleDelete"
+                             />   
+                        </div>
+                    }
+                </div>
+
+               @*  <ul class="list-group list-group-flush">
                     @foreach(var tache in TachesFiltrees)
                     {
                         <li class="list-group-item d-flex justify-content-between align-items-center">
@@ -115,11 +130,49 @@ else
                             </span>
                         </li>
                     }
-                </ul>
+                </ul> *@
             }
         </div>
     </div>
 
+
+
+}
+
+@if (showDeleteModal && todoToDelete != null)
+{
+    <div class="modal fade show d-block" style="background-color: rgba(0,0,0,0.5);">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Confirmer la suppression</h5>
+                    <button type="button" class="btn-close btn-close-white"
+                            @onclick="CancelDelete"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Êtes-vous sûr de vouloir supprimer cette tâche ?</p>
+                    <div class="alert alert-warning">
+                        <strong>@todoToDelete.Title</strong>
+                    </div>
+                    <p class="text-muted small">Cette action est irréversible.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" @onclick="CancelDelete">
+                        Annuler
+                    </button>
+                    <button type="button" class="btn btn-danger"
+                            @onclick="ConfirmDelete"
+                            disabled="@isDeleting">
+                        @if (isDeleting)
+                        {
+                            <span class="spinner-border spinner-border-sm me-2"></span>
+                        }
+                        Supprimer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
 }
 
 
@@ -130,6 +183,43 @@ else
 @code {
     private List<TodoItem> todos = new();
     private bool isLoading = true;
+
+    //gestion de la modale de suppression
+    private bool showDeleteModal = false;
+    private TodoItem? todoToDelete;
+    private bool isDeleting = false;
+
+    private void HandleDelete(TodoItem todo)
+    {
+        //afficher le modale au lieu de supprimer directement
+        todoToDelete = todo;
+        showDeleteModal = true;
+    }
+
+    private void CancelDelete()
+    {
+        showDeleteModal = false;
+        todoToDelete = null;
+    }
+
+    private async Task ConfirmDelete()
+    {
+        if (todoToDelete == null) return;
+
+        isDeleting = true;
+
+        var success = await TodoService.DeleteAsync(todoToDelete.Id);
+
+        if (success)
+        {
+            todos.Remove(todoToDelete);
+        }
+
+        isDeleting = false;
+        showDeleteModal = false;
+        todoToDelete = null;
+    }
+
 
     //Filtre UI
     private string filtre = "all";
@@ -158,12 +248,18 @@ else
         Navigation.NavigateTo("/todos/create");
     }
 
-    private async Task ToggleTache(TodoItem tache)
+    private async Task HandleToggle(TodoItem tache)
     {
         if(await TodoService.ToggleAsync(tache.Id))
         {
             tache.IsCompleted = !tache.IsCompleted;
         }
+    }
+
+    private async Task HandleEdit(TodoItem tache)
+    {
+        //Dirige vers la page de modification
+        Navigation.NavigateTo($"/todos/edit/{tache.Id}");
     }
 
     private async Task Logout()
@@ -172,21 +268,21 @@ else
         Navigation.NavigateTo("/Auth/LoginPage");
     }
 
-    private string GetPriorityBadgeClass(int priority) => priority switch
-    {
-        >= 4 => "bg-danger",
-        >= 3 => "bd-warning",
-        _ => "bg-secondary"
-    };
+    // private string GetPriorityBadgeClass(int priority) => priority switch
+    // {
+    //     >= 4 => "bg-danger",
+    //     >= 3 => "bd-warning",
+    //     _ => "bg-secondary"
+    // };
 
-    private string GetPriorityText(int priority) => priority switch
-    {
-        5 => "Urgente",
-        4 => "Haute",
-        3 => "Normale",
-        2 => "Basse",
-        _ => "Très basse"
-    };
+    // private string GetPriorityText(int priority) => priority switch
+    // {
+    //     5 => "Urgente",
+    //     4 => "Haute",
+    //     3 => "Normale",
+    //     2 => "Basse",
+    //     _ => "Très basse"
+    // };
 
 
 

@@ -136,7 +136,7 @@ namespace TodoListBlazor.Services
             {
                 await SetAuthorizationHeaderAsync();
 
-                var response = await _http.PatchAsync($"api/todo/{id}/completed",null);
+                var response = await _http.PatchAsync($"api/todo/{id}/complete",null);
                 return response.IsSuccessStatusCode;
             }
             catch (Exception ex)

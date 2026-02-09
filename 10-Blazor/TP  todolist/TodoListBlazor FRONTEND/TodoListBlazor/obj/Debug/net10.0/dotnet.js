@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "TodoListBlazor",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-XaYBYxmN9BD8rSlnL7OH4lsSx47knSUG8WGpB4Z6aUU=",
+    "hash": "sha256-1/DK5aMofPJOKApp6fzc1gsJsSs9eSsYJfIUMcMCeZ0=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.87vtjjdetb.js"
@@ -1248,16 +1248,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "TodoListBlazor.wasm",
-        "name": "TodoListBlazor.un0s79bm08.wasm",
-        "integrity": "sha256-prL5jmGyHtSfefa1bj8dB7N/IedMvJo2Y09rvZFqE7g=",
+        "name": "TodoListBlazor.6z48o78lqc.wasm",
+        "integrity": "sha256-Mh/VQzePBy8g/2bqSPE8ApeYqy80UlEheojeKwNWcHg=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "TodoListBlazor.pdb",
-        "name": "TodoListBlazor.y9xh8maryz.pdb",
-        "integrity": "sha256-tkLJx8NxHPArHWutl+fD8y6JT5HBgvfeab/4A1iidUE=",
+        "name": "TodoListBlazor.pqtrwbf0re.pdb",
+        "integrity": "sha256-Uetx7IeVUAMf1PtAY4EADvkMYxQ1+xpP/MigGaWB9Ow=",
         "cache": "force-cache"
       }
     ],
