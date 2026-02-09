@@ -11,6 +11,38 @@
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\pages\\createtodo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\pages\\createtodo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\dtos\\createtododto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\dtos\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\dtos\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\pages\\auth\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\pages\\auth\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -23,40 +55,16 @@
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\dtos\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\dtos\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|solutionrelative:todolistblazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C0056F0B-184F-3E42-D357-C38F6C751FCA}|TodoListBlazor\\TodoListBlazor.csproj|c:\\users\\administrateur\\desktop\\10-blazor\\tp  todolist\\todolistblazor frontend\\todolistblazor\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -90,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Bookmark",
@@ -99,54 +107,84 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "CreateTodo.razor",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\CreateTodo.razor",
+              "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\CreateTodo.razor",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\CreateTodo.razor",
+              "RelativeToolTip": "TodoListBlazor\\Pages\\CreateTodo.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T08:13:04.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateTodoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\CreateTodoDto.cs",
+              "RelativeDocumentMoniker": "TodoListBlazor\\Dtos\\CreateTodoDto.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\CreateTodoDto.cs",
+              "RelativeToolTip": "TodoListBlazor\\Dtos\\CreateTodoDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:06:24.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "TodoService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\TodoService.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Services\\TodoService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\TodoService.cs",
               "RelativeToolTip": "TodoListBlazor\\Services\\TodoService.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAowIkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAmwEkAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T13:22:33.201Z"
+              "WhenOpened": "2026-02-06T13:22:33.201Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "TodoItem.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\TodoItem.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Dtos\\TodoItem.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\TodoItem.cs",
               "RelativeToolTip": "TodoListBlazor\\Dtos\\TodoItem.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAA8wCgAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T13:10:16.24Z"
+              "WhenOpened": "2026-02-06T13:10:16.24Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "ITodoService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\ITodoService.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Services\\ITodoService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\ITodoService.cs",
               "RelativeToolTip": "TodoListBlazor\\Services\\ITodoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T13:05:37.679Z"
+              "WhenOpened": "2026-02-06T13:05:37.679Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Services\\AuthService.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\AuthService.cs",
               "RelativeToolTip": "TodoListBlazor\\Services\\AuthService.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAqwEYAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T11:12:59.369Z"
+              "WhenOpened": "2026-02-06T11:12:59.369Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "IAuthService.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Services\\IAuthService.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Services\\IAuthService.cs",
@@ -158,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "AuthResponse.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\AuthResponse.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Dtos\\AuthResponse.cs",
@@ -176,14 +214,14 @@
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\Dashboard.razor",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\Dashboard.razor",
               "RelativeToolTip": "TodoListBlazor\\Pages\\Dashboard.razor",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAmwK8AAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAF8AAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-06T10:29:41.004Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Dtos\\RegisterDto.cs",
               "RelativeDocumentMoniker": "TodoListBlazor\\Dtos\\RegisterDto.cs",
@@ -195,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "Register.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\Auth\\Register.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\Auth\\Register.razor",
@@ -207,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "LoginPage.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\Auth\\LoginPage.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\Auth\\LoginPage.razor",
@@ -219,7 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "NotFound.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\NotFound.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\NotFound.razor",
@@ -237,14 +275,14 @@
               "RelativeDocumentMoniker": "TodoListBlazor\\Program.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Program.cs",
               "RelativeToolTip": "TodoListBlazor\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAABlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-04T12:53:05.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "App.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\App.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\App.razor",
@@ -256,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "Counter.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\Counter.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\Counter.razor",
@@ -268,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\_Imports.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\_Imports.razor",
@@ -276,23 +314,25 @@
               "RelativeToolTip": "TodoListBlazor\\_Imports.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-04T12:51:20.734Z"
+              "WhenOpened": "2026-02-04T12:51:20.734Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 2,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Layout\\NavMenu.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Layout\\NavMenu.razor",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Layout\\NavMenu.razor",
               "RelativeToolTip": "TodoListBlazor\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAwCAAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwBsAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-04T12:49:09.4Z"
+              "WhenOpened": "2026-02-04T12:49:09.4Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "MainLayout.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Layout\\MainLayout.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Layout\\MainLayout.razor",
@@ -304,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "TodoListBlazor\\Properties\\launchSettings.json",
@@ -316,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "index.html",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\wwwroot\\index.html",
               "RelativeDocumentMoniker": "TodoListBlazor\\wwwroot\\index.html",
@@ -328,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "Home.razor",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\10-Blazor\\TP  todolist\\TodoListBlazor FRONTEND\\TodoListBlazor\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "TodoListBlazor\\Pages\\Home.razor",

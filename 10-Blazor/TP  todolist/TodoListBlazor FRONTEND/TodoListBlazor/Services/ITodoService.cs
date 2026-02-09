@@ -8,7 +8,7 @@ namespace TodoListBlazor.Services
         Task<List<TodoItem>> GetAllAsync();
 
         Task<TodoItem> GetByIdAsync(int id);
-        Task<TodoItem?> CreateAsync(TodoItem todo);
+        Task<TodoItem?> CreateAsync(CreateTodoDto createDto);
         Task<bool> UpdateAsync(TodoItem todo);
         Task<bool> DeleteAsync(int id);
 

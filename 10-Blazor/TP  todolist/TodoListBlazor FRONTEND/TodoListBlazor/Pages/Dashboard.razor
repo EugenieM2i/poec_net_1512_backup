@@ -32,7 +32,7 @@ else
             <div class="card bg-primary text-white">
                 <div class="card-body">
                     <h5 class="card-title">Total</h5>
-                    <h2 class="mb-0">0</h2>
+                    <h2 class="mb-0">@todos.Count</h2>
                 </div>
             </div>
         </div>
@@ -42,7 +42,7 @@ else
             <div class="card bg-success text-white">
                 <div class="card-body">
                     <h5 class="card-title">Terminées</h5>
-                    <h2 class="mb-0">0</h2>
+                    <h2 class="mb-0">@todos.Where(t=>t.IsCompleted).Count()</h2>
                 </div>
             </div>
         </div>
@@ -52,7 +52,7 @@ else
             <div class="card bg-warning text-white">
                 <div class="card-body">
                     <h5 class="card-title">En cours</h5>
-                    <h2 class="mb-0">0</h2>
+                    <h2 class="mb-0">@todos.Where(t => !t.IsCompleted).Count()</h2>
                 </div>
             </div>
         </div>
@@ -73,7 +73,7 @@ else
                         <option value="done">Terminées</option>
                         <option value="todo">En cours</option>
                 </select>
-                <button class="btn btn-primary btn-sm">
+                <button class="btn btn-primary btn-sm" @onclick="ToCreatePage">
                     <i class="bi bi-plus-lg me-1"></i>Nouvelle tâche
                 </button>
             </div>
@@ -93,10 +93,13 @@ else
                     {
                         <li class="list-group-item d-flex justify-content-between align-items-center">
                             <div class="d-flex align-items-center">
-                                <input type="checkbox"
-                                        class="form-check-input me-3"
-                                        checked="@tache.IsCompleted"
-                                        @onchange="async _=> await ToggleTache(tache)"/>
+                                <div class="form-check form-switch">
+                                    <input type="checkbox"
+                                           class="form-check-input me-3"
+                                           checked="@tache.IsCompleted"
+                                           @onchange="async _ => await ToggleTache(tache)" />
+                                </div>
+                               
                                 <div>
                                     <span class="@(tache.IsCompleted ? "text-decoration-line-through text-muted" : "")">
                                         @tache.Title
@@ -148,6 +151,11 @@ else
         todos = await TodoService.GetAllAsync();
         isLoading = false;
 
+    }
+
+    private void ToCreatePage()
+    {
+        Navigation.NavigateTo("/todos/create");
     }
 
     private async Task ToggleTache(TodoItem tache)

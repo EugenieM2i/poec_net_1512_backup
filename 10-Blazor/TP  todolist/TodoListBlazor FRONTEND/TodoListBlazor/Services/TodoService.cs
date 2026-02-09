@@ -71,7 +71,7 @@ namespace TodoListBlazor.Services
         }
 
 
-        public async Task<TodoItem?> CreateAsync(TodoItem todo)
+        public async Task<TodoItem?> CreateAsync(CreateTodoDto todo)
         {
             try
             {
