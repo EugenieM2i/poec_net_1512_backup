@@ -3,16 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B312C9A-2AA4-469A-91EB-269CFA081C2F}|Exercice1\\Exercice1.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B312C9A-2AA4-469A-91EB-269CFA081C2F}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B312C9A-2AA4-469A-91EB-269CFA081C2F}|Exercice1\\Exercice1.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice1\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B312C9A-2AA4-469A-91EB-269CFA081C2F}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\uppercasedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\uppercasedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F0DF9A9D-6653-4CFD-8659-C6DB37084636}|ExercicesDesignPattern\\ExercicesDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercicesdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0DF9A9D-6653-4CFD-8659-C6DB37084636}|ExercicesDesignPattern\\ExercicesDesignPattern.csproj|solutionrelative:exercicesdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\prefixdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\prefixdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\textdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\textdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\plaintext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\plaintext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice2\\itext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FC03D-5D1D-4693-9E5C-A8CEBBA4FB5A}|Exercice2\\Exercice2.csproj|solutionrelative:exercice2\\itext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7D82A4-23E9-C6DF-6F9D-532F73C7A1D5}|Exercice1\\Exercice1.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7D82A4-23E9-C6DF-6F9D-532F73C7A1D5}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7D82A4-23E9-C6DF-6F9D-532F73C7A1D5}|Exercice1\\Exercice1.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercice1\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7D82A4-23E9-C6DF-6F9D-532F73C7A1D5}|Exercice1\\Exercice1.csproj|solutionrelative:exercice1\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C483ABDE-56B7-2E27-68D4-5A0F5C80C06B}|ExercicesDesignPattern\\ExercicesDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\04-exercices\\exercicesdesignpattern\\exercicesdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C483ABDE-56B7-2E27-68D4-5A0F5C80C06B}|ExercicesDesignPattern\\ExercicesDesignPattern.csproj|solutionrelative:exercicesdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,6 +55,84 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "UpperCaseDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\UpperCaseDecorator.cs",
+              "RelativeDocumentMoniker": "Exercice2\\UpperCaseDecorator.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\UpperCaseDecorator.cs",
+              "RelativeToolTip": "Exercice2\\UpperCaseDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:20:46.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PrefixDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\PrefixDecorator.cs",
+              "RelativeDocumentMoniker": "Exercice2\\PrefixDecorator.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\PrefixDecorator.cs",
+              "RelativeToolTip": "Exercice2\\PrefixDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:17:01.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\TextDecorator.cs",
+              "RelativeDocumentMoniker": "Exercice2\\TextDecorator.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\TextDecorator.cs",
+              "RelativeToolTip": "Exercice2\\TextDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:12:41.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlainText.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\PlainText.cs",
+              "RelativeDocumentMoniker": "Exercice2\\PlainText.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\PlainText.cs",
+              "RelativeToolTip": "Exercice2\\PlainText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:09:38.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IText.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\IText.cs",
+              "RelativeDocumentMoniker": "Exercice2\\IText.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\IText.cs",
+              "RelativeToolTip": "Exercice2\\IText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:08:07.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\Program.cs",
+              "RelativeDocumentMoniker": "Exercice2\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice2\\Program.cs",
+              "RelativeToolTip": "Exercice2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:07:14.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "House.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice1\\House.cs",
               "RelativeDocumentMoniker": "Exercice1\\House.cs",
@@ -38,12 +140,11 @@
               "RelativeToolTip": "Exercice1\\House.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAIwBMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T11:08:24.895Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T11:08:24.895Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\Exercice1\\Program.cs",
               "RelativeDocumentMoniker": "Exercice1\\Program.cs",
@@ -56,7 +157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\04-Exercices\\ExercicesDesignPattern\\ExercicesDesignPattern\\Program.cs",
               "RelativeDocumentMoniker": "ExercicesDesignPattern\\Program.cs",
@@ -64,8 +165,7 @@
               "RelativeToolTip": "ExercicesDesignPattern\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T11:03:41.737Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T11:03:41.737Z"
             }
           ]
         }
