@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\strucutural\\decorator\\pizzadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\strucutural\\decorator\\pizzadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\behavorial\\observer\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\behavorial\\observer\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\behavorial\\observer\\myobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\behavorial\\observer\\myobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\behavorial\\observer\\iobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\behavorial\\observer\\iobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\strucutural\\decorator\\pizzadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|solutionrelative:demodesignpattern\\strucutural\\decorator\\pizzadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49198B5C-1DA2-2610-B5B9-1ADDF28A0EBC}|DemoDesignPattern\\DemoDesignPattern.csproj|c:\\users\\administrateur\\desktop\\poec_net_1512\\11-designs pattern \u0026 architectures\\03-demos\\demodesignpattern\\demodesignpattern\\strucutural\\decorator\\olivedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +58,46 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\Subject.cs",
+              "RelativeDocumentMoniker": "DemoDesignPattern\\Behavorial\\Observer\\Subject.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\Subject.cs",
+              "RelativeToolTip": "DemoDesignPattern\\Behavorial\\Observer\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:03:30.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "MyObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\MyObserver.cs",
+              "RelativeDocumentMoniker": "DemoDesignPattern\\Behavorial\\Observer\\MyObserver.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\MyObserver.cs",
+              "RelativeToolTip": "DemoDesignPattern\\Behavorial\\Observer\\MyObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:00:23.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\IObserver.cs",
+              "RelativeDocumentMoniker": "DemoDesignPattern\\Behavorial\\Observer\\IObserver.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Behavorial\\Observer\\IObserver.cs",
+              "RelativeToolTip": "DemoDesignPattern\\Behavorial\\Observer\\IObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T14:59:34.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "OliveDecorator.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Strucutural\\Decorator\\OliveDecorator.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Strucutural\\Decorator\\OliveDecorator.cs",
@@ -54,12 +105,11 @@
               "RelativeToolTip": "DemoDesignPattern\\Strucutural\\Decorator\\OliveDecorator.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T12:50:21.119Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T12:50:21.119Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "CheeseDecorator.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Strucutural\\Decorator\\CheeseDecorator.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Strucutural\\Decorator\\CheeseDecorator.cs",
@@ -67,12 +117,11 @@
               "RelativeToolTip": "DemoDesignPattern\\Strucutural\\Decorator\\CheeseDecorator.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T12:45:13.022Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T12:45:13.022Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "PizzaDecorator.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Strucutural\\Decorator\\PizzaDecorator.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Strucutural\\Decorator\\PizzaDecorator.cs",
@@ -85,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "PlainPizza.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Strucutural\\Decorator\\PlainPizza.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Strucutural\\Decorator\\PlainPizza.cs",
@@ -93,12 +142,11 @@
               "RelativeToolTip": "DemoDesignPattern\\Strucutural\\Decorator\\PlainPizza.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T12:34:21.344Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T12:34:21.344Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "IPizza.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Strucutural\\Decorator\\IPizza.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Strucutural\\Decorator\\IPizza.cs",
@@ -106,12 +154,11 @@
               "RelativeToolTip": "DemoDesignPattern\\Strucutural\\Decorator\\IPizza.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T12:32:48.1Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T12:32:48.1Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Creational\\Builder\\Person.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Creational\\Builder\\Person.cs",
@@ -123,13 +170,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Program.cs",
               "RelativeDocumentMoniker": "DemoDesignPattern\\Program.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Desktop\\poec_net_1512\\11-Designs pattern \u0026 architectures\\03-demos\\DemoDesignPattern\\DemoDesignPattern\\Program.cs",
               "RelativeToolTip": "DemoDesignPattern\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAACgAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACoAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-10T09:31:02.152Z",
               "EditorCaption": ""
