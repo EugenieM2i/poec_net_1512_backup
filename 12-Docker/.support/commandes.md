@@ -36,6 +36,27 @@ docker run -i -t <nom image>
 docker run -it <nom image>
 ```
 
+* Lancement d'un conteneur d'image en mode détaché: 
+
+```bash
+docker run -d <nom image>
+```
+
+* Lancement d'un conteneur d'image via une redirection de ports: 
+
+```bash
+docker run -p <port hôte>:<port conteneur> <nom image>
+```
+
+* Exécuter une commande dans un conteneur en cours d'exécution
+
+```bash
+docker exec <ID | Nom du conteneur> commande
+
+# Si besoin de l'intéractivité
+docker exec -it <ID | Nom du conteneur> commande
+```
+
 * Voir les conteneurs en cours d'exécution:
 
 ```bash
