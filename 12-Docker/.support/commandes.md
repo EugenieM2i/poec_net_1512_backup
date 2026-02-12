@@ -48,6 +48,36 @@ docker run -d <nom image>
 docker run -p <port hôte>:<port conteneur> <nom image>
 ```
 
+* Lancer un conteneur avec un volume anonyme lié à un dossier particulier de l'image / du conteneur
+
+```bash
+docker run -v :/emplacement/a/sauvegarder <nom image>
+```
+
+* Lancer un conteneur avec un volume nommé lié à un dossier particulier de l'image / du conteneur
+
+```bash
+docker run -v nom-volume:/emplacement/a/sauvegarder <nom image>
+```
+
+* Lancer un conteneur avec un bind mount lié à un dossier particulier de l'image / du conteneur
+
+```bash
+docker run -v /emplacement/sur/hote:/emplacement/a/sauvegarder <nom image>
+```
+
+* Lancer un conteneur avec une variable d'environnement
+
+```bash
+docker run -e NOM_VARIABLE_ENVIRONNEMENT=valeur <nom image>
+```
+
+* Lancer un conteneur avec nom personnalisé
+
+```bash
+docker run --name <nom conteneur> <nom image>
+```
+
 * Exécuter une commande dans un conteneur en cours d'exécution
 
 ```bash
