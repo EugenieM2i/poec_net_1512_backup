@@ -18,6 +18,18 @@ docker search <terme de recherche>
 docker pull <nom de l'image>
 ```
 
+* Créer un réseau 
+
+```bash
+docker network create <nom réseau>
+```
+
+* Inspecter un conteneur pour en tirer des infos 
+
+```bash
+docker inspect <ID | Nom conteneur>
+```
+
 ## Lancement d'un conteneur 
 
 * Lancement d'un conteneur d'image classique: 
@@ -76,6 +88,12 @@ docker run -e NOM_VARIABLE_ENVIRONNEMENT=valeur <nom image>
 
 ```bash
 docker run --name <nom conteneur> <nom image>
+```
+
+* Lancer un conteneur avec un réseau
+
+```bash
+docker run --network <nom réseau> <nom image>
 ```
 
 * Exécuter une commande dans un conteneur en cours d'exécution
