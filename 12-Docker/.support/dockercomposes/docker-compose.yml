@@ -7,15 +7,15 @@ services:
     volumes:
       - data:/var/lib/mysql
     healthcheck:
-      test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost"]
-      interval: 1m
-      timeout: 10s
-      retries: 2
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-ppassword"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
   mysql-client:
     image: mysql:latest
-    # depends_on:
-    #   mysql-server:
-    #     condition: service_healthy
+    depends_on:
+      mysql-server:
+        condition: service_healthy
     container_name: mysql-client
     environment:
       - MYSQL_ALLOW_EMPTY_PASSWORD=true
@@ -23,9 +23,9 @@ services:
     build:
       context: website
       dockerfile: blabla.dockerfile
-    # depends_on:
-    #   mysql-server:
-    #     condition: service_healthy
+    depends_on:
+      mysql-server:
+        condition: service_healthy
     container_name: my-website
     ports:
       - "8120:80"
