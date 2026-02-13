@@ -30,6 +30,30 @@ docker network create <nom réseau>
 docker inspect <ID | Nom conteneur>
 ```
 
+* Sauvegarder un conteneur et ses changements sous forme d'image
+
+```bash
+docker commit <ID | Nom conteneur> <Nom d'image>
+```
+
+* Création d'une image de toute pièce à partir d'un Dockerfile (le terminal est au même niveau que le fichier `Dockerfile`):
+
+```bash
+docker build -t <nom d'image> .
+```
+
+* Renommer (créer un duplicat) d'une image
+
+```bash
+docker tag <Ancien nom d'image> <Nouveau nom d'image>
+```
+
+* Ajouter une image locale dans un registre d'image de conteneur distant
+
+```bash
+docker push <Nom d'image>
+```
+
 ## Lancement d'un conteneur 
 
 * Lancement d'un conteneur d'image classique: 
